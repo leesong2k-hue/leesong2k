@@ -44,3 +44,15 @@ h1,h2,h3{font-family:'Noto Serif KR',serif!important;color:#342e27;}h2{font-size
 .st-key-menu_grid .stButton button:hover{background:#eaf0df;border-color:#8da277;}
 @media(min-width:641px){.st-key-menu_grid [data-testid="stHorizontalBlock"]{gap:.45rem;}}
 @media(max-width:640px){.cuisine-banner{min-height:115px;padding:20px;}.cuisine-banner h2{font-size:1.6rem!important;}.st-key-menu_grid .stButton button{min-height:48px;}}
+.substitution-table { max-height: 420px; overflow-y: auto; }
+.substitution-table table { width: 100%; table-layout: fixed; border-collapse: collapse; }
+.substitution-table th, .substitution-table td { padding: .5rem; text-align: left; overflow-wrap: anywhere; }
+.substitution-table th { position: sticky; top: 0; background: var(--background-color, #fff); }
+@media (max-width: 700px) {
+  .substitution-table { max-height: none; overflow: visible; }
+  .substitution-table table, .substitution-table tbody, .substitution-table tr { display: block; }
+  .substitution-table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .substitution-table tr { margin-bottom: .75rem; border: 1px solid #e5e0d5; border-radius: .5rem; }
+  .substitution-table td { display: grid; grid-template-columns: 5rem minmax(0, 1fr); gap: .5rem; border: 0; }
+  .substitution-table td::before { content: attr(data-label); font-weight: 600; }
+}

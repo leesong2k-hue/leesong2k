@@ -68,7 +68,7 @@ if is_home and hero_path.is_file():
     st.markdown(f'''<section class="welcome-hero" aria-label="다양한 요리가 차려진 자취피티 요리책 메인 배너"
         style="background-image:linear-gradient(90deg,rgba(27,32,23,.82),rgba(27,32,23,.30) 48%,rgba(27,32,23,.04)),url('data:image/png;base64,{hero_image}')">
         <div class="welcome-copy"><span class="welcome-eyebrow">자취요리+지피티</span>
-        <h1>자취피티<span>재료는 가볍게, 식탁은 풍성하게.</span></h1>
+        <h1>자취피티<span class="welcome-tagline">재료는 가볍게, 식탁은 풍성하게.</span></h1>
         <p>가진 재료로 대화하고,<br>오늘의 메뉴를 찾아보세요.</p></div>
         </section>''', unsafe_allow_html=True)
 else:

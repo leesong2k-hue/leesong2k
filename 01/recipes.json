@@ -2514,8 +2514,8 @@
         "section": "양념"
       },
       {
-        "name": "전분물(전분",
-        "quantity_text": "1큰술 + 물 2큰술, 생략 가능)",
+        "name": "전분물",
+        "quantity_text": "(전분 1큰술 + 물 2큰술, 생략 가능)",
         "original_text": "전분물(전분 1큰술 + 물 2큰술, 생략 가능)",
         "section": "양념"
       },
@@ -3298,6 +3298,2870 @@
       "물 100ml를 붓고 뚜껑을 덮어 감자가 푹 무를 때까지 5분간 끓여줍니다.",
       "불을 끄고 믹서기나 핸드블렌더로 재료를 곱게 갈아줍니다. (믹서기가 없으면 포크나 국자로 곱게 으깨줍니다.)",
       "다시 약불에 올린 뒤 우유 250ml와 치킨스톡(또는 소금)을 넣고 저어가며 2분간 끓인 후 파슬리 가루를 뿌려 마무리합니다."
+    ]
+  },
+  {
+    "id": "western-07",
+    "name": "베이컨 크림 파스타",
+    "category": "양식",
+    "description": "사용자가 제공한 레시피",
+    "difficulty": "미기재",
+    "time_minutes": null,
+    "servings": null,
+    "image": "assets/recipes/western-07.png",
+    "image_note": "AI 생성 참고 이미지 · 실제 완성 모습과 다를 수 있습니다.",
+    "tip": "원문 분량입니다. 인분과 총 조리 시간은 제공되지 않았습니다.",
+    "source": "user",
+    "ingredients": [
+      {
+        "name": "스파게티 면",
+        "quantity_text": "1인분(500원 동전 크기)",
+        "original_text": "스파게티 면 1인분(500원 동전 크기)",
+        "section": "재료"
+      },
+      {
+        "name": "베이컨",
+        "quantity_text": "3줄 (대체: 햄 또는 비엔나 소시지 적당량)",
+        "original_text": "베이컨 3줄 (대체: 햄 또는 비엔나 소시지 적당량)",
+        "section": "재료"
+      },
+      {
+        "name": "양파",
+        "quantity_text": "1/4개",
+        "original_text": "양파 1/4개",
+        "section": "재료"
+      },
+      {
+        "name": "양송이버섯",
+        "quantity_text": "2개 (생략 가능)",
+        "original_text": "양송이버섯 2개 (생략 가능)",
+        "section": "재료"
+      },
+      {
+        "name": "물",
+        "quantity_text": "1L",
+        "original_text": "물 1L",
+        "section": "재료"
+      },
+      {
+        "name": "우유",
+        "quantity_text": "200ml",
+        "original_text": "우유 200ml",
+        "section": "양념"
+      },
+      {
+        "name": "슬라이스 체다치즈",
+        "quantity_text": "1장 (대체: 모차렐라 치즈 1줌)",
+        "original_text": "슬라이스 체다치즈 1장 (대체: 모차렐라 치즈 1줌)",
+        "section": "양념"
+      },
+      {
+        "name": "다진 마늘",
+        "quantity_text": "0.5큰술",
+        "original_text": "다진 마늘 0.5큰술",
+        "section": "양념"
+      },
+      {
+        "name": "식용유",
+        "quantity_text": "1큰술 (대체: 올리브유 또는 버터)",
+        "original_text": "식용유 1큰술 (대체: 올리브유 또는 버터)",
+        "section": "양념"
+      },
+      {
+        "name": "소금",
+        "quantity_text": "1큰술(면 삶기용)",
+        "original_text": "소금 1큰술(면 삶기용)",
+        "section": "양념"
+      },
+      {
+        "name": "후추",
+        "quantity_text": "약간",
+        "original_text": "후추 약간",
+        "section": "양념"
+      }
+    ],
+    "steps": [
+      "양파와 양송이버섯은 얇게 썰고, 베이컨은 한입 크기로 자릅니다.",
+      "끓는 물에 소금 1큰술을 넣고 스파게티 면을 7~8분간 삶아 건져냅니다.",
+      "팬에 식용유를 두르고 다진 마늘, 양파, 베이컨, 버섯을 넣고 중불에서 볶아줍니다.",
+      "우유 200ml를 붓고 끓어오르면 약불로 줄인 뒤 슬라이스 치즈를 넣어 녹입니다.",
+      "삶아진 면을 넣고 소스가 걸쭉하게 배어들 때까지 1분간 볶은 뒤 후추를 뿌려 마무리합니다."
+    ]
+  },
+  {
+    "id": "western-08",
+    "name": "스팸 김치 필라프",
+    "category": "양식",
+    "description": "사용자가 제공한 레시피",
+    "difficulty": "미기재",
+    "time_minutes": null,
+    "servings": null,
+    "image": "assets/recipes/western-08.png",
+    "image_note": "AI 생성 참고 이미지 · 실제 완성 모습과 다를 수 있습니다.",
+    "tip": "원문 분량입니다. 인분과 총 조리 시간은 제공되지 않았습니다.",
+    "source": "user",
+    "ingredients": [
+      {
+        "name": "밥",
+        "quantity_text": "1공기",
+        "original_text": "밥 1공기",
+        "section": "재료"
+      },
+      {
+        "name": "스팸",
+        "quantity_text": "100g(작은 캔 1/2개)",
+        "original_text": "스팸 100g(작은 캔 1/2개)",
+        "section": "재료"
+      },
+      {
+        "name": "잘 익은 김치",
+        "quantity_text": "1/3컵",
+        "original_text": "잘 익은 김치 1/3컵",
+        "section": "재료"
+      },
+      {
+        "name": "양파",
+        "quantity_text": "1/4개",
+        "original_text": "양파 1/4개",
+        "section": "재료"
+      },
+      {
+        "name": "계란",
+        "quantity_text": "1개(프라이용)",
+        "original_text": "계란 1개(프라이용)",
+        "section": "재료"
+      },
+      {
+        "name": "식용유",
+        "quantity_text": "1큰술",
+        "original_text": "식용유 1큰술",
+        "section": "재료"
+      },
+      {
+        "name": "굴소스",
+        "quantity_text": "0.5큰술 (대체: 진간장 0.5큰술)",
+        "original_text": "굴소스 0.5큰술 (대체: 진간장 0.5큰술)",
+        "section": "양념"
+      },
+      {
+        "name": "참기름",
+        "quantity_text": "0.5큰술",
+        "original_text": "참기름 0.5큰술",
+        "section": "양념"
+      },
+      {
+        "name": "후추",
+        "quantity_text": "약간",
+        "original_text": "후추 약간",
+        "section": "양념"
+      },
+      {
+        "name": "통깨",
+        "quantity_text": "약간",
+        "original_text": "통깨 약간",
+        "section": "양념"
+      }
+    ],
+    "steps": [
+      "스팸, 김치, 양파는 모두 잘게 다져 준비합니다.",
+      "달군 팬에 식용유를 두르고 다진 김치와 양파를 넣어 중불에서 1분간 볶아줍니다.",
+      "다진 스팸을 넣고 함께 볶다가 밥 1공기를 넣어 골고루 섞어가며 2분간 볶습니다.",
+      "굴소스와 후추를 넣고 1분간 더 볶은 뒤 불을 끄고 참기름과 통깨를 두릅니다.",
+      "그릇에 담은 필라프 위에 계란프라이를 올려 마무리합니다."
+    ]
+  },
+  {
+    "id": "western-09",
+    "name": "감자 에그마요 샌드위치",
+    "category": "양식",
+    "description": "사용자가 제공한 레시피",
+    "difficulty": "미기재",
+    "time_minutes": null,
+    "servings": null,
+    "image": "assets/recipes/western-09.png",
+    "image_note": "AI 생성 참고 이미지 · 실제 완성 모습과 다를 수 있습니다.",
+    "tip": "원문 분량입니다. 인분과 총 조리 시간은 제공되지 않았습니다.",
+    "source": "user",
+    "ingredients": [
+      {
+        "name": "식빵",
+        "quantity_text": "2장",
+        "original_text": "식빵 2장",
+        "section": "재료"
+      },
+      {
+        "name": "감자",
+        "quantity_text": "1개",
+        "original_text": "감자 1개",
+        "section": "재료"
+      },
+      {
+        "name": "계란",
+        "quantity_text": "1개",
+        "original_text": "계란 1개",
+        "section": "재료"
+      },
+      {
+        "name": "오이",
+        "quantity_text": "약간(생략 가능)",
+        "original_text": "오이 약간(생략 가능)",
+        "section": "재료"
+      },
+      {
+        "name": "마요네즈",
+        "quantity_text": "2.5큰술",
+        "original_text": "마요네즈 2.5큰술",
+        "section": "양념"
+      },
+      {
+        "name": "설탕",
+        "quantity_text": "0.5작은술",
+        "original_text": "설탕 0.5작은술",
+        "section": "양념"
+      },
+      {
+        "name": "소금",
+        "quantity_text": "2꼬집",
+        "original_text": "소금 2꼬집",
+        "section": "양념"
+      },
+      {
+        "name": "후추",
+        "quantity_text": "약간",
+        "original_text": "후추 약간",
+        "section": "양념"
+      }
+    ],
+    "steps": [
+      "감자는 껍질을 벗겨 작게 썰어 전자레인지에 3~4분간 익히고, 계란은 삶아 껍질을 벗깁니다.",
+      "볼에 익힌 감자와 삶은 계란을 넣고 포크로 곱게 으깨줍니다.",
+      "으깬 재료에 마요네즈, 설탕, 소금, 후추를 넣고 골고루 섞어 에그마요 필링을 만듭니다.",
+      "식빵 2장은 마른 팬에 노릇하게 굽고, 오이를 넣을 경우 얇게 슬라이스합니다.",
+      "한쪽 식빵 위에 에그마요 필링과 오이를 올린 뒤 나머지 식빵을 덮고 반으로 잘라 마무리합니다."
+    ]
+  },
+  {
+    "id": "western-10",
+    "name": "치즈 감자전 (해시브라운 스타일)",
+    "category": "양식",
+    "description": "사용자가 제공한 레시피",
+    "difficulty": "미기재",
+    "time_minutes": null,
+    "servings": null,
+    "image": "assets/recipes/western-10.png",
+    "image_note": "AI 생성 참고 이미지 · 실제 완성 모습과 다를 수 있습니다.",
+    "tip": "원문 분량입니다. 인분과 총 조리 시간은 제공되지 않았습니다.",
+    "source": "user",
+    "ingredients": [
+      {
+        "name": "감자",
+        "quantity_text": "2개",
+        "original_text": "감자 2개",
+        "section": "재료"
+      },
+      {
+        "name": "양파",
+        "quantity_text": "1/4개",
+        "original_text": "양파 1/4개",
+        "section": "재료"
+      },
+      {
+        "name": "모차렐라 치즈",
+        "quantity_text": "1/2컵 (대체: 슬라이스 치즈 1장)",
+        "original_text": "모차렐라 치즈 1/2컵 (대체: 슬라이스 치즈 1장)",
+        "section": "재료"
+      },
+      {
+        "name": "식용유",
+        "quantity_text": "2큰술",
+        "original_text": "식용유 2큰술",
+        "section": "재료"
+      },
+      {
+        "name": "부침가루 또는 전분",
+        "quantity_text": "2큰술 (대체: 밀가루 2큰술)",
+        "original_text": "부침가루 또는 전분 2큰술 (대체: 밀가루 2큰술)",
+        "section": "양념"
+      },
+      {
+        "name": "소금",
+        "quantity_text": "0.5작은술",
+        "original_text": "소금 0.5작은술",
+        "section": "양념"
+      },
+      {
+        "name": "후추",
+        "quantity_text": "약간",
+        "original_text": "후추 약간",
+        "section": "양념"
+      },
+      {
+        "name": "케첩",
+        "quantity_text": "적당량",
+        "original_text": "케첩 적당량",
+        "section": "양념"
+      }
+    ],
+    "steps": [
+      "감자와 양파는 껍질을 벗겨 가늘게 채 썰거나 강판에 갈아 물기를 가볍게 짭니다.",
+      "볼에 손질한 감자와 양파, 부침가루, 소금, 후추를 넣고 잘 섞어 반죽을 만듭니다.",
+      "달군 팬에 식용유를 두르고 반죽의 절반을 넓고 얇게 펴 올린 뒤 중약불에서 3분간 굽습니다.",
+      "반죽 위에 모차렐라 치즈를 올리고 남은 반죽을 덮어줍니다.",
+      "바닥면이 노릇해지면 뒤집어 반대쪽도 3분간 바삭하게 구운 뒤 케첩을 곁들여 마무리합니다."
+    ]
+  },
+  {
+    "id": "western-11",
+    "name": "버터 갈릭 새우볶음",
+    "category": "양식",
+    "description": "사용자가 제공한 레시피",
+    "difficulty": "미기재",
+    "time_minutes": null,
+    "servings": null,
+    "image": "assets/recipes/western-11.png",
+    "image_note": "AI 생성 참고 이미지 · 실제 완성 모습과 다를 수 있습니다.",
+    "tip": "원문 분량입니다. 인분과 총 조리 시간은 제공되지 않았습니다.",
+    "source": "user",
+    "ingredients": [
+      {
+        "name": "냉동 새우살",
+        "quantity_text": "1줌",
+        "original_text": "냉동 새우살 1줌",
+        "section": "재료"
+      },
+      {
+        "name": "마늘",
+        "quantity_text": "5쪽",
+        "original_text": "마늘 5쪽",
+        "section": "재료"
+      },
+      {
+        "name": "브로콜리",
+        "quantity_text": "약간(생략 가능)",
+        "original_text": "브로콜리 약간(생략 가능)",
+        "section": "재료"
+      },
+      {
+        "name": "버터",
+        "quantity_text": "1조각 (대체: 식용유 1큰술)",
+        "original_text": "버터 1조각 (대체: 식용유 1큰술)",
+        "section": "재료"
+      },
+      {
+        "name": "소금",
+        "quantity_text": "2꼬집",
+        "original_text": "소금 2꼬집",
+        "section": "양념"
+      },
+      {
+        "name": "후추",
+        "quantity_text": "약간",
+        "original_text": "후추 약간",
+        "section": "양념"
+      },
+      {
+        "name": "레몬즙",
+        "quantity_text": "약간 (대체: 식초 0.5작은술, 생략 가능)",
+        "original_text": "레몬즙 약간 (대체: 식초 0.5작은술, 생략 가능)",
+        "section": "양념"
+      },
+      {
+        "name": "파슬리 가루",
+        "quantity_text": "약간(생략 가능)",
+        "original_text": "파슬리 가루 약간(생략 가능)",
+        "section": "양념"
+      }
+    ],
+    "steps": [
+      "냉동 새우는 물에 헹궈 물기를 빼고, 마늘은 얇게 편 썰며 브로콜리는 한입 크기로 자릅니다.",
+      "팬에 버터를 녹이고 편 썬 마늘을 넣어 약불에서 노릇해질 때까지 향을 냅니다.",
+      "새우와 브로콜리를 넣고 중불에서 새우가 붉게 익을 때까지 2분간 볶아줍니다.",
+      "소금과 후추로 간을 맞추고 레몬즙을 살짝 뿌려 30초간 더 볶습니다.",
+      "접시에 담아 파슬리 가루를 뿌려 마무리합니다."
+    ]
+  },
+  {
+    "id": "western-12",
+    "name": "로제 떡볶이 (크림+고추장)",
+    "category": "양식",
+    "description": "사용자가 제공한 레시피",
+    "difficulty": "미기재",
+    "time_minutes": null,
+    "servings": null,
+    "image": "assets/recipes/western-12.png",
+    "image_note": "AI 생성 참고 이미지 · 실제 완성 모습과 다를 수 있습니다.",
+    "tip": "원문 분량입니다. 인분과 총 조리 시간은 제공되지 않았습니다.",
+    "source": "user",
+    "ingredients": [
+      {
+        "name": "떡볶이 떡",
+        "quantity_text": "15줄",
+        "original_text": "떡볶이 떡 15줄",
+        "section": "재료"
+      },
+      {
+        "name": "비엔나 소시지",
+        "quantity_text": "5개 (대체: 어묵 1장 또는 베이컨 1줄)",
+        "original_text": "비엔나 소시지 5개 (대체: 어묵 1장 또는 베이컨 1줄)",
+        "section": "재료"
+      },
+      {
+        "name": "양파",
+        "quantity_text": "1/4개",
+        "original_text": "양파 1/4개",
+        "section": "재료"
+      },
+      {
+        "name": "물",
+        "quantity_text": "150ml",
+        "original_text": "물 150ml",
+        "section": "재료"
+      },
+      {
+        "name": "고추장",
+        "quantity_text": "0.5큰술",
+        "original_text": "고추장 0.5큰술",
+        "section": "양념"
+      },
+      {
+        "name": "고춧가루",
+        "quantity_text": "0.5큰술",
+        "original_text": "고춧가루 0.5큰술",
+        "section": "양념"
+      },
+      {
+        "name": "설탕",
+        "quantity_text": "0.5큰술",
+        "original_text": "설탕 0.5큰술",
+        "section": "양념"
+      },
+      {
+        "name": "진간장",
+        "quantity_text": "0.5큰술",
+        "original_text": "진간장 0.5큰술",
+        "section": "양념"
+      },
+      {
+        "name": "우유",
+        "quantity_text": "100ml",
+        "original_text": "우유 100ml",
+        "section": "양념"
+      },
+      {
+        "name": "슬라이스 체다치즈",
+        "quantity_text": "1장 (대체: 모차렐라 치즈 1줌)",
+        "original_text": "슬라이스 체다치즈 1장 (대체: 모차렐라 치즈 1줌)",
+        "section": "양념"
+      },
+      {
+        "name": "후추",
+        "quantity_text": "약간",
+        "original_text": "후추 약간",
+        "section": "양념"
+      }
+    ],
+    "steps": [
+      "떡은 물에 가볍게 헹궈 불려 두고, 소시지와 양파는 먹기 좋은 크기로 썰어 준비합니다.",
+      "팬에 물 150ml, 고추장, 고춧가루, 설탕, 진간장을 넣고 끓어오르면 떡, 소시지, 양파를 넣습니다.",
+      "국물이 절반 정도로 졸아들면 우유 100ml를 붓고 중약불에서 2분간 끓여줍니다.",
+      "슬라이스 치즈를 넣고 저어가며 녹인 뒤 농도가 자작해질 때까지 졸여줍니다.",
+      "후추를 살짝 뿌려 접시에 담아 마무리합니다."
+    ]
+  },
+  {
+    "id": "western-13",
+    "name": "소시지 에그 스크램블 덮밥",
+    "category": "양식",
+    "description": "사용자가 제공한 레시피",
+    "difficulty": "미기재",
+    "time_minutes": null,
+    "servings": null,
+    "image": "assets/recipes/western-13.png",
+    "image_note": "AI 생성 참고 이미지 · 실제 완성 모습과 다를 수 있습니다.",
+    "tip": "원문 분량입니다. 인분과 총 조리 시간은 제공되지 않았습니다.",
+    "source": "user",
+    "ingredients": [
+      {
+        "name": "밥",
+        "quantity_text": "1공기",
+        "original_text": "밥 1공기",
+        "section": "재료"
+      },
+      {
+        "name": "계란",
+        "quantity_text": "2개",
+        "original_text": "계란 2개",
+        "section": "재료"
+      },
+      {
+        "name": "비엔나 소시지",
+        "quantity_text": "6개",
+        "original_text": "비엔나 소시지 6개",
+        "section": "재료"
+      },
+      {
+        "name": "대파",
+        "quantity_text": "약간",
+        "original_text": "대파 약간",
+        "section": "재료"
+      },
+      {
+        "name": "식용유",
+        "quantity_text": "1큰술",
+        "original_text": "식용유 1큰술",
+        "section": "재료"
+      },
+      {
+        "name": "우유",
+        "quantity_text": "1큰술 (대체: 물 1큰술)",
+        "original_text": "우유 1큰술 (대체: 물 1큰술)",
+        "section": "양념"
+      },
+      {
+        "name": "소금",
+        "quantity_text": "2꼬집",
+        "original_text": "소금 2꼬집",
+        "section": "양념"
+      },
+      {
+        "name": "굴소스",
+        "quantity_text": "0.5큰술 (대체: 진간장 0.5큰술)",
+        "original_text": "굴소스 0.5큰술 (대체: 진간장 0.5큰술)",
+        "section": "양념"
+      },
+      {
+        "name": "후추",
+        "quantity_text": "약간",
+        "original_text": "후추 약간",
+        "section": "양념"
+      },
+      {
+        "name": "통깨",
+        "quantity_text": "약간",
+        "original_text": "통깨 약간",
+        "section": "양념"
+      }
+    ],
+    "steps": [
+      "소시지는 어슷 썰고, 대파는 송송 썰며, 볼에 계란 2개와 우유, 소금을 넣고 잘 풀어줍니다.",
+      "팬에 식용유를 두르고 소시지와 대파를 넣어 중불에서 1분간 볶아줍니다.",
+      "약불로 줄인 뒤 계란물을 붓고 주걱으로 천천히 저어가며 촉촉하게 익혀 스크램블을 만듭니다.",
+      "굴소스를 살짝 둘러 가볍게 섞은 뒤 후추를 뿌립니다.",
+      "그릇에 담은 밥 위에 스크램블을 올리고 통깨를 뿌려 마무리합니다."
+    ]
+  },
+  {
+    "id": "western-14",
+    "name": "바질 페스토 계란 토스트",
+    "category": "양식",
+    "description": "사용자가 제공한 레시피",
+    "difficulty": "미기재",
+    "time_minutes": null,
+    "servings": null,
+    "image": "assets/recipes/western-14.png",
+    "image_note": "AI 생성 참고 이미지 · 실제 완성 모습과 다를 수 있습니다.",
+    "tip": "원문 분량입니다. 인분과 총 조리 시간은 제공되지 않았습니다.",
+    "source": "user",
+    "ingredients": [
+      {
+        "name": "식빵",
+        "quantity_text": "2장",
+        "original_text": "식빵 2장",
+        "section": "재료"
+      },
+      {
+        "name": "계란",
+        "quantity_text": "2개",
+        "original_text": "계란 2개",
+        "section": "재료"
+      },
+      {
+        "name": "방울토마토",
+        "quantity_text": "4개 (대체: 오이 또는 상추 적당량)",
+        "original_text": "방울토마토 4개 (대체: 오이 또는 상추 적당량)",
+        "section": "재료"
+      },
+      {
+        "name": "버터",
+        "quantity_text": "1조각 (대체: 식용유 1큰술)",
+        "original_text": "버터 1조각 (대체: 식용유 1큰술)",
+        "section": "재료"
+      },
+      {
+        "name": "시판 바질 페스토",
+        "quantity_text": "1.5큰술 (대체: 다진 마늘 0.3큰술 + 올리브유 1큰술 + 소금 1꼬집)",
+        "original_text": "시판 바질 페스토 1.5큰술 (대체: 다진 마늘 0.3큰술 + 올리브유 1큰술 + 소금 1꼬집)",
+        "section": "양념"
+      },
+      {
+        "name": "소금",
+        "quantity_text": "1꼬집",
+        "original_text": "소금 1꼬집",
+        "section": "양념"
+      },
+      {
+        "name": "후추",
+        "quantity_text": "약간",
+        "original_text": "후추 약간",
+        "section": "양념"
+      }
+    ],
+    "steps": [
+      "방울토마토는 반으로 자르고, 볼에 계란 2개와 소금 1꼬집을 넣고 풀어줍니다.",
+      "팬에 버터를 녹이고 식빵 2장을 앞뒤로 노릇하게 구워 접시에 옮깁니다.",
+      "같은 팬에 계란물을 부어 도톰하게 스크램블 또는 부침 형태로 익혀줍니다.",
+      "구운 식빵 한쪽 면에 바질 페스토를 고르게 바릅니다.",
+      "익힌 계란과 방울토마토를 올리고 후추를 뿌린 뒤 나머지 식빵을 덮어 마무리합니다."
+    ]
+  },
+  {
+    "id": "western-15",
+    "name": "콘치즈 계란말이",
+    "category": "양식",
+    "description": "사용자가 제공한 레시피",
+    "difficulty": "미기재",
+    "time_minutes": null,
+    "servings": null,
+    "image": "assets/recipes/western-15.png",
+    "image_note": "AI 생성 참고 이미지 · 실제 완성 모습과 다를 수 있습니다.",
+    "tip": "원문 분량입니다. 인분과 총 조리 시간은 제공되지 않았습니다.",
+    "source": "user",
+    "ingredients": [
+      {
+        "name": "계란",
+        "quantity_text": "3개",
+        "original_text": "계란 3개",
+        "section": "재료"
+      },
+      {
+        "name": "스위트콘 통조림",
+        "quantity_text": "3큰술",
+        "original_text": "스위트콘 통조림 3큰술",
+        "section": "재료"
+      },
+      {
+        "name": "모차렐라 치즈",
+        "quantity_text": "1/2컵 (대체: 슬라이스 치즈 1장)",
+        "original_text": "모차렐라 치즈 1/2컵 (대체: 슬라이스 치즈 1장)",
+        "section": "재료"
+      },
+      {
+        "name": "대파",
+        "quantity_text": "약간",
+        "original_text": "대파 약간",
+        "section": "재료"
+      },
+      {
+        "name": "식용유",
+        "quantity_text": "1큰술",
+        "original_text": "식용유 1큰술",
+        "section": "재료"
+      },
+      {
+        "name": "소금",
+        "quantity_text": "2꼬집",
+        "original_text": "소금 2꼬집",
+        "section": "양념"
+      },
+      {
+        "name": "마요네즈",
+        "quantity_text": "0.5큰술",
+        "original_text": "마요네즈 0.5큰술",
+        "section": "양념"
+      },
+      {
+        "name": "후추",
+        "quantity_text": "약간",
+        "original_text": "후추 약간",
+        "section": "양념"
+      },
+      {
+        "name": "케첩",
+        "quantity_text": "적당량",
+        "original_text": "케첩 적당량",
+        "section": "양념"
+      }
+    ],
+    "steps": [
+      "스위트콘은 물기를 빼고, 대파는 잘게 다져 준비합니다.",
+      "볼에 계란 3개, 소금, 마요네즈, 후추, 다진 대파를 넣고 잘 섞어 계란물을 만듭니다.",
+      "약불로 달군 팬에 식용유를 두르고 계란물의 절반을 부어 넓게 폅니다.",
+      "계란이 반쯤 익으면 스위트콘과 모차렐라 치즈를 길게 올리고 돌돌 말아줍니다.",
+      "남은 계란물을 부어 이어 말아가며 약불에서 속까지 익힌 뒤 한입 크기로 썰고 케첩을 곁들여 마무리합니다."
+    ]
+  },
+  {
+    "id": "western-16",
+    "name": "치즈 오븐구이 스파게티 (팬 조리 버전)",
+    "category": "양식",
+    "description": "사용자가 제공한 레시피",
+    "difficulty": "미기재",
+    "time_minutes": null,
+    "servings": null,
+    "image": "assets/recipes/western-16.png",
+    "image_note": "AI 생성 참고 이미지 · 실제 완성 모습과 다를 수 있습니다.",
+    "tip": "원문 분량입니다. 인분과 총 조리 시간은 제공되지 않았습니다.",
+    "source": "user",
+    "ingredients": [
+      {
+        "name": "스파게티 면",
+        "quantity_text": "1인분",
+        "original_text": "스파게티 면 1인분",
+        "section": "재료"
+      },
+      {
+        "name": "양파",
+        "quantity_text": "1/4개",
+        "original_text": "양파 1/4개",
+        "section": "재료"
+      },
+      {
+        "name": "비엔나 소시지",
+        "quantity_text": "4개 (대체: 베이컨 2줄 또는 참치 약간)",
+        "original_text": "비엔나 소시지 4개 (대체: 베이컨 2줄 또는 참치 약간)",
+        "section": "재료"
+      },
+      {
+        "name": "모차렐라 치즈",
+        "quantity_text": "1컵",
+        "original_text": "모차렐라 치즈 1컵",
+        "section": "재료"
+      },
+      {
+        "name": "물",
+        "quantity_text": "1L",
+        "original_text": "물 1L",
+        "section": "재료"
+      },
+      {
+        "name": "시판 토마토 파스타 소스",
+        "quantity_text": "1컵(약 200g) (대체: 케첩 5큰술 + 설탕 0.5큰술 + 진간장 0.5큰술 + 물 3큰술)",
+        "original_text": "시판 토마토 파스타 소스 1컵(약 200g) (대체: 케첩 5큰술 + 설탕 0.5큰술 + 진간장 0.5큰술 + 물 3큰술)",
+        "section": "양념"
+      },
+      {
+        "name": "다진 마늘",
+        "quantity_text": "0.5큰술",
+        "original_text": "다진 마늘 0.5큰술",
+        "section": "양념"
+      },
+      {
+        "name": "식용유",
+        "quantity_text": "1큰술",
+        "original_text": "식용유 1큰술",
+        "section": "양념"
+      },
+      {
+        "name": "소금",
+        "quantity_text": "1큰술(면 삶기용)",
+        "original_text": "소금 1큰술(면 삶기용)",
+        "section": "양념"
+      },
+      {
+        "name": "파슬리 가루",
+        "quantity_text": "약간(생략 가능)",
+        "original_text": "파슬리 가루 약간(생략 가능)",
+        "section": "양념"
+      }
+    ],
+    "steps": [
+      "양파는 다지고, 소시지는 동그랗게 썰어 준비합니다.",
+      "끓는 물에 소금 1큰술을 넣고 스파게티 면을 7분간 삶아 건져냅니다.",
+      "팬에 식용유를 두르고 다진 마늘, 양파, 소시지를 볶다가 삶은 면과 토마토 소스를 넣고 1분간 볶아줍니다.",
+      "볶은 면 위에 모차렐라 치즈를 듬뿍 올리고 팬 뚜껑을 덮습니다.",
+      "약불에서 2~3분간 두어 치즈가 완전히 녹으면 뚜껑을 열고 파슬리 가루를 뿌려 마무리합니다."
+    ]
+  },
+  {
+    "id": "chinese-07",
+    "name": "중화풍 제육 덮밥",
+    "category": "중식",
+    "description": "사용자가 제공한 레시피",
+    "difficulty": "미기재",
+    "time_minutes": null,
+    "servings": null,
+    "image": "assets/recipes/chinese-07.png",
+    "image_note": "AI 생성 참고 이미지 · 실제 완성 모습과 다를 수 있습니다.",
+    "tip": "원문 분량입니다. 인분과 총 조리 시간은 제공되지 않았습니다.",
+    "source": "user",
+    "ingredients": [
+      {
+        "name": "돼지고기 앞다리살 또는 불고기용",
+        "quantity_text": "150g",
+        "original_text": "돼지고기 앞다리살 또는 불고기용 150g",
+        "section": "재료"
+      },
+      {
+        "name": "양파",
+        "quantity_text": "1/4개",
+        "original_text": "양파 1/4개",
+        "section": "재료"
+      },
+      {
+        "name": "대파",
+        "quantity_text": "1/3대",
+        "original_text": "대파 1/3대",
+        "section": "재료"
+      },
+      {
+        "name": "밥",
+        "quantity_text": "1공기",
+        "original_text": "밥 1공기",
+        "section": "재료"
+      },
+      {
+        "name": "식용유",
+        "quantity_text": "1큰술",
+        "original_text": "식용유 1큰술",
+        "section": "재료"
+      },
+      {
+        "name": "굴소스",
+        "quantity_text": "1큰술 (대체: 진간장 1큰술)",
+        "original_text": "굴소스 1큰술 (대체: 진간장 1큰술)",
+        "section": "양념"
+      },
+      {
+        "name": "두반장",
+        "quantity_text": "0.5큰술 (대체: 고추장 0.5큰술)",
+        "original_text": "두반장 0.5큰술 (대체: 고추장 0.5큰술)",
+        "section": "양념"
+      },
+      {
+        "name": "진간장",
+        "quantity_text": "0.5큰술",
+        "original_text": "진간장 0.5큰술",
+        "section": "양념"
+      },
+      {
+        "name": "설탕",
+        "quantity_text": "0.5큰술",
+        "original_text": "설탕 0.5큰술",
+        "section": "양념"
+      },
+      {
+        "name": "다진 마늘",
+        "quantity_text": "0.5큰술",
+        "original_text": "다진 마늘 0.5큰술",
+        "section": "양념"
+      },
+      {
+        "name": "후추",
+        "quantity_text": "약간",
+        "original_text": "후추 약간",
+        "section": "양념"
+      },
+      {
+        "name": "참기름",
+        "quantity_text": "0.5큰술",
+        "original_text": "참기름 0.5큰술",
+        "section": "양념"
+      }
+    ],
+    "steps": [
+      "돼지고기는 한입 크기로 썰고, 양파는 채 썰며 대파는 송송 썰어 준비합니다.",
+      "팬에 식용유를 두르고 대파와 다진 마늘을 넣어 약불에서 향을 낸 뒤 고기를 넣고 볶습니다.",
+      "고기가 반쯤 익으면 양파를 넣고 함께 볶아줍니다.",
+      "굴소스, 두반장, 진간장, 설탕, 후추를 넣고 센불에서 양념이 배도록 1분간 빠르게 볶습니다.",
+      "참기름을 두른 뒤 그릇에 담은 밥 위에 얹어 마무리합니다."
+    ]
+  },
+  {
+    "id": "chinese-08",
+    "name": "계란 탕수 소시지 볶음",
+    "category": "중식",
+    "description": "사용자가 제공한 레시피",
+    "difficulty": "미기재",
+    "time_minutes": null,
+    "servings": null,
+    "image": "assets/recipes/chinese-08.png",
+    "image_note": "AI 생성 참고 이미지 · 실제 완성 모습과 다를 수 있습니다.",
+    "tip": "원문 분량입니다. 인분과 총 조리 시간은 제공되지 않았습니다.",
+    "source": "user",
+    "ingredients": [
+      {
+        "name": "비엔나 소시지",
+        "quantity_text": "12개",
+        "original_text": "비엔나 소시지 12개",
+        "section": "재료"
+      },
+      {
+        "name": "양파",
+        "quantity_text": "1/4개",
+        "original_text": "양파 1/4개",
+        "section": "재료"
+      },
+      {
+        "name": "피망 또는 파프리카",
+        "quantity_text": "1/4개 (대체: 대파 1/3대)",
+        "original_text": "피망 또는 파프리카 1/4개 (대체: 대파 1/3대)",
+        "section": "재료"
+      },
+      {
+        "name": "계란",
+        "quantity_text": "1개(프라이용)",
+        "original_text": "계란 1개(프라이용)",
+        "section": "재료"
+      },
+      {
+        "name": "식용유",
+        "quantity_text": "1큰술",
+        "original_text": "식용유 1큰술",
+        "section": "재료"
+      },
+      {
+        "name": "케첩",
+        "quantity_text": "2큰술",
+        "original_text": "케첩 2큰술",
+        "section": "양념"
+      },
+      {
+        "name": "식초",
+        "quantity_text": "1.5큰술",
+        "original_text": "식초 1.5큰술",
+        "section": "양념"
+      },
+      {
+        "name": "설탕",
+        "quantity_text": "1.5큰술",
+        "original_text": "설탕 1.5큰술",
+        "section": "양념"
+      },
+      {
+        "name": "진간장",
+        "quantity_text": "0.5큰술",
+        "original_text": "진간장 0.5큰술",
+        "section": "양념"
+      },
+      {
+        "name": "물",
+        "quantity_text": "3큰술",
+        "original_text": "물 3큰술",
+        "section": "양념"
+      },
+      {
+        "name": "전분물",
+        "quantity_text": "(전분 0.5큰술 + 물 1큰술, 생략 가능)",
+        "original_text": "전분물(전분 0.5큰술 + 물 1큰술, 생략 가능)",
+        "section": "양념"
+      }
+    ],
+    "steps": [
+      "소시지는 칼집을 내고, 양파와 피망은 한입 크기로 썰어 준비합니다.",
+      "볼에 케첩, 식초, 설탕, 진간장, 물을 섞어 새콤달콤한 탕수 소스를 만듭니다.",
+      "팬에 식용유를 두르고 소시지, 양파, 피망을 넣어 중불에서 1분간 볶아줍니다.",
+      "탕수 소스를 붓고 끓어오르면 전분물을 넣어 농도를 살짝 맞춘 뒤 불을 끕니다.",
+      "그릇에 담고 계란프라이를 곁들여 마무리합니다."
+    ]
+  },
+  {
+    "id": "chinese-09",
+    "name": "마늘쫑 돼지고기 볶음",
+    "category": "중식",
+    "description": "사용자가 제공한 레시피",
+    "difficulty": "미기재",
+    "time_minutes": null,
+    "servings": null,
+    "image": "assets/recipes/chinese-09.png",
+    "image_note": "AI 생성 참고 이미지 · 실제 완성 모습과 다를 수 있습니다.",
+    "tip": "원문 분량입니다. 인분과 총 조리 시간은 제공되지 않았습니다.",
+    "source": "user",
+    "ingredients": [
+      {
+        "name": "마늘쫑",
+        "quantity_text": "1줌",
+        "original_text": "마늘쫑 1줌",
+        "section": "재료"
+      },
+      {
+        "name": "돼지고기 채 썬 것 또는 다진 고기",
+        "quantity_text": "120g (대체: 베이컨 2줄 또는 스팸 적당량)",
+        "original_text": "돼지고기 채 썬 것 또는 다진 고기 120g (대체: 베이컨 2줄 또는 스팸 적당량)",
+        "section": "재료"
+      },
+      {
+        "name": "식용유",
+        "quantity_text": "1큰술",
+        "original_text": "식용유 1큰술",
+        "section": "재료"
+      },
+      {
+        "name": "굴소스",
+        "quantity_text": "1큰술 (대체: 진간장 1큰술)",
+        "original_text": "굴소스 1큰술 (대체: 진간장 1큰술)",
+        "section": "양념"
+      },
+      {
+        "name": "진간장",
+        "quantity_text": "0.5큰술",
+        "original_text": "진간장 0.5큰술",
+        "section": "양념"
+      },
+      {
+        "name": "설탕",
+        "quantity_text": "0.5작은술",
+        "original_text": "설탕 0.5작은술",
+        "section": "양념"
+      },
+      {
+        "name": "다진 마늘",
+        "quantity_text": "0.5큰술",
+        "original_text": "다진 마늘 0.5큰술",
+        "section": "양념"
+      },
+      {
+        "name": "후추",
+        "quantity_text": "약간",
+        "original_text": "후추 약간",
+        "section": "양념"
+      },
+      {
+        "name": "참기름",
+        "quantity_text": "0.5큰술",
+        "original_text": "참기름 0.5큰술",
+        "section": "양념"
+      },
+      {
+        "name": "통깨",
+        "quantity_text": "약간",
+        "original_text": "통깨 약간",
+        "section": "양념"
+      }
+    ],
+    "steps": [
+      "마늘쫑은 질긴 끝부분을 다듬고 4~5cm 길이로 썰어 준비합니다.",
+      "팬에 식용유를 두르고 다진 마늘과 돼지고기를 넣어 중불에서 고기가 익을 때까지 볶아줍니다.",
+      "마늘쫑을 넣고 센불에서 1분간 빠르게 볶아 아삭한 식감을 살립니다.",
+      "굴소스, 진간장, 설탕, 후추를 넣고 30초~1분간 더 볶아 양념을 입힙니다.",
+      "불을 끄고 참기름과 통깨를 뿌려 마무리합니다."
+    ]
+  },
+  {
+    "id": "chinese-10",
+    "name": "중화풍 계란국",
+    "category": "중식",
+    "description": "사용자가 제공한 레시피",
+    "difficulty": "미기재",
+    "time_minutes": null,
+    "servings": null,
+    "image": "assets/recipes/chinese-10.png",
+    "image_note": "AI 생성 참고 이미지 · 실제 완성 모습과 다를 수 있습니다.",
+    "tip": "원문 분량입니다. 인분과 총 조리 시간은 제공되지 않았습니다.",
+    "source": "user",
+    "ingredients": [
+      {
+        "name": "계란",
+        "quantity_text": "2개",
+        "original_text": "계란 2개",
+        "section": "재료"
+      },
+      {
+        "name": "대파",
+        "quantity_text": "1/3대",
+        "original_text": "대파 1/3대",
+        "section": "재료"
+      },
+      {
+        "name": "양파",
+        "quantity_text": "1/4개 (생략 가능)",
+        "original_text": "양파 1/4개 (생략 가능)",
+        "section": "재료"
+      },
+      {
+        "name": "물",
+        "quantity_text": "400ml",
+        "original_text": "물 400ml",
+        "section": "재료"
+      },
+      {
+        "name": "치킨스톡",
+        "quantity_text": "0.5큰술 (대체: 굴소스 0.5큰술 또는 국간장 1큰술)",
+        "original_text": "치킨스톡 0.5큰술 (대체: 굴소스 0.5큰술 또는 국간장 1큰술)",
+        "section": "양념"
+      },
+      {
+        "name": "진간장",
+        "quantity_text": "0.5큰술",
+        "original_text": "진간장 0.5큰술",
+        "section": "양념"
+      },
+      {
+        "name": "소금",
+        "quantity_text": "약간",
+        "original_text": "소금 약간",
+        "section": "양념"
+      },
+      {
+        "name": "후추",
+        "quantity_text": "약간",
+        "original_text": "후추 약간",
+        "section": "양념"
+      },
+      {
+        "name": "참기름",
+        "quantity_text": "0.5큰술",
+        "original_text": "참기름 0.5큰술",
+        "section": "양념"
+      }
+    ],
+    "steps": [
+      "대파는 송송 썰고, 볼에 계란 2개를 깨 넣어 잘 풀어줍니다.",
+      "냄비에 물 400ml와 치킨스톡, 진간장을 넣고 센불에서 끓여줍니다.",
+      "국물이 끓으면 대파를 넣고 한소끔 끓인 뒤 불을 약불로 줄입니다.",
+      "계란물을 젓가락으로 저어가며 국물 위로 가늘게 돌려 부어줍니다.",
+      "계란이 몽글몽글하게 떠오르면 소금과 후추로 간을 맞추고 참기름을 둘러 마무리합니다."
+    ]
+  },
+  {
+    "id": "chinese-11",
+    "name": "고추잡채 덮밥 (부추·피망 활용)",
+    "category": "중식",
+    "description": "사용자가 제공한 레시피",
+    "difficulty": "미기재",
+    "time_minutes": null,
+    "servings": null,
+    "image": "assets/recipes/chinese-11.png",
+    "image_note": "AI 생성 참고 이미지 · 실제 완성 모습과 다를 수 있습니다.",
+    "tip": "원문 분량입니다. 인분과 총 조리 시간은 제공되지 않았습니다.",
+    "source": "user",
+    "ingredients": [
+      {
+        "name": "피망 또는 청고추",
+        "quantity_text": "2개",
+        "original_text": "피망 또는 청고추 2개",
+        "section": "재료"
+      },
+      {
+        "name": "부추",
+        "quantity_text": "한 줌 (대체: 양파 1/4개 + 대파 1/2대)",
+        "original_text": "부추 한 줌 (대체: 양파 1/4개 + 대파 1/2대)",
+        "section": "재료"
+      },
+      {
+        "name": "돼지고기 채 썬 것",
+        "quantity_text": "100g (대체: 참치캔 100g)",
+        "original_text": "돼지고기 채 썬 것 100g (대체: 참치캔 100g)",
+        "section": "재료"
+      },
+      {
+        "name": "밥",
+        "quantity_text": "1공기",
+        "original_text": "밥 1공기",
+        "section": "재료"
+      },
+      {
+        "name": "식용유",
+        "quantity_text": "1큰술",
+        "original_text": "식용유 1큰술",
+        "section": "재료"
+      },
+      {
+        "name": "굴소스",
+        "quantity_text": "1큰술 (대체: 진간장 1큰술)",
+        "original_text": "굴소스 1큰술 (대체: 진간장 1큰술)",
+        "section": "양념"
+      },
+      {
+        "name": "진간장",
+        "quantity_text": "0.5큰술",
+        "original_text": "진간장 0.5큰술",
+        "section": "양념"
+      },
+      {
+        "name": "설탕",
+        "quantity_text": "0.5작은술",
+        "original_text": "설탕 0.5작은술",
+        "section": "양념"
+      },
+      {
+        "name": "다진 마늘",
+        "quantity_text": "0.5큰술",
+        "original_text": "다진 마늘 0.5큰술",
+        "section": "양념"
+      },
+      {
+        "name": "후추",
+        "quantity_text": "약간",
+        "original_text": "후추 약간",
+        "section": "양념"
+      },
+      {
+        "name": "참기름",
+        "quantity_text": "0.5큰술",
+        "original_text": "참기름 0.5큰술",
+        "section": "양념"
+      }
+    ],
+    "steps": [
+      "피망은 가늘게 채 썰고, 부추는 4~5cm 길이로 썰어 준비합니다.",
+      "팬에 식용유를 두르고 다진 마늘과 돼지고기를 넣어 중불에서 볶아줍니다.",
+      "고기가 익으면 채 썬 피망과 굴소스, 진간장, 설탕, 후추를 넣고 센불에서 1분간 볶습니다.",
+      "불을 끄거나 약불로 줄인 뒤 부추와 참기름을 넣고 잔열로 20초간 가볍게 섞어줍니다.",
+      "그릇에 담은 밥 위에 얹어 마무리합니다."
+    ]
+  },
+  {
+    "id": "chinese-12",
+    "name": "짬뽕풍 라면 볶음밥",
+    "category": "중식",
+    "description": "사용자가 제공한 레시피",
+    "difficulty": "미기재",
+    "time_minutes": null,
+    "servings": null,
+    "image": "assets/recipes/chinese-12.png",
+    "image_note": "AI 생성 참고 이미지 · 실제 완성 모습과 다를 수 있습니다.",
+    "tip": "원문 분량입니다. 인분과 총 조리 시간은 제공되지 않았습니다.",
+    "source": "user",
+    "ingredients": [
+      {
+        "name": "찬밥",
+        "quantity_text": "1공기",
+        "original_text": "찬밥 1공기",
+        "section": "재료"
+      },
+      {
+        "name": "봉지라면 면과 분말스프",
+        "quantity_text": "1/2봉지 (대체: 고춧가루 1큰술 + 치킨스톡 0.5작은술)",
+        "original_text": "봉지라면 면과 분말스프 1/2봉지 (대체: 고춧가루 1큰술 + 치킨스톡 0.5작은술)",
+        "section": "재료"
+      },
+      {
+        "name": "오징어 또는 새우살",
+        "quantity_text": "약간 (생략 가능)",
+        "original_text": "오징어 또는 새우살 약간 (생략 가능)",
+        "section": "재료"
+      },
+      {
+        "name": "양파",
+        "quantity_text": "1/4개",
+        "original_text": "양파 1/4개",
+        "section": "재료"
+      },
+      {
+        "name": "대파",
+        "quantity_text": "1/3대",
+        "original_text": "대파 1/3대",
+        "section": "재료"
+      },
+      {
+        "name": "계란",
+        "quantity_text": "1개",
+        "original_text": "계란 1개",
+        "section": "재료"
+      },
+      {
+        "name": "식용유",
+        "quantity_text": "1큰술",
+        "original_text": "식용유 1큰술",
+        "section": "재료"
+      },
+      {
+        "name": "굴소스",
+        "quantity_text": "0.5큰술 (대체: 진간장 0.5큰술)",
+        "original_text": "굴소스 0.5큰술 (대체: 진간장 0.5큰술)",
+        "section": "양념"
+      },
+      {
+        "name": "참기름",
+        "quantity_text": "0.5큰술",
+        "original_text": "참기름 0.5큰술",
+        "section": "양념"
+      },
+      {
+        "name": "후추",
+        "quantity_text": "약간",
+        "original_text": "후추 약간",
+        "section": "양념"
+      }
+    ],
+    "steps": [
+      "양파와 대파는 잘게 썰고, 라면 면은 잘게 부숴 끓는 물에 1분간 살짝 데쳐 건져둡니다.",
+      "팬에 식용유를 두르고 대파와 양파를 볶다가 계란 1개를 깨 넣어 스크램블을 만듭니다.",
+      "찬밥과 데친 면을 넣고 함께 볶아줍니다.",
+      "라면 분말스프 1/2봉지와 굴소스 0.5큰술을 넣고 중불에서 고루 섞어가며 2분간 볶습니다.",
+      "후추를 뿌리고 참기름을 둘러 마무리합니다."
+    ]
+  },
+  {
+    "id": "chinese-13",
+    "name": "매콤 간장 닭가슴살 볶음 (궁보계정 스타일)",
+    "category": "중식",
+    "description": "사용자가 제공한 레시피",
+    "difficulty": "미기재",
+    "time_minutes": null,
+    "servings": null,
+    "image": "assets/recipes/chinese-13.png",
+    "image_note": "AI 생성 참고 이미지 · 실제 완성 모습과 다를 수 있습니다.",
+    "tip": "원문 분량입니다. 인분과 총 조리 시간은 제공되지 않았습니다.",
+    "source": "user",
+    "ingredients": [
+      {
+        "name": "닭가슴살",
+        "quantity_text": "150g",
+        "original_text": "닭가슴살 150g",
+        "section": "재료"
+      },
+      {
+        "name": "땅콩 또는 아몬드",
+        "quantity_text": "약간 (대체: 해바라기씨 또는 생략 가능)",
+        "original_text": "땅콩 또는 아몬드 약간 (대체: 해바라기씨 또는 생략 가능)",
+        "section": "재료"
+      },
+      {
+        "name": "양파",
+        "quantity_text": "1/4개",
+        "original_text": "양파 1/4개",
+        "section": "재료"
+      },
+      {
+        "name": "대파",
+        "quantity_text": "1/3대",
+        "original_text": "대파 1/3대",
+        "section": "재료"
+      },
+      {
+        "name": "청양고추",
+        "quantity_text": "1개",
+        "original_text": "청양고추 1개",
+        "section": "재료"
+      },
+      {
+        "name": "식용유",
+        "quantity_text": "1큰술",
+        "original_text": "식용유 1큰술",
+        "section": "재료"
+      },
+      {
+        "name": "진간장",
+        "quantity_text": "1.5큰술",
+        "original_text": "진간장 1.5큰술",
+        "section": "양념"
+      },
+      {
+        "name": "식초",
+        "quantity_text": "1큰술",
+        "original_text": "식초 1큰술",
+        "section": "양념"
+      },
+      {
+        "name": "설탕",
+        "quantity_text": "1큰술",
+        "original_text": "설탕 1큰술",
+        "section": "양념"
+      },
+      {
+        "name": "굴소스",
+        "quantity_text": "0.5큰술 (대체: 진간장 0.5큰술 추가)",
+        "original_text": "굴소스 0.5큰술 (대체: 진간장 0.5큰술 추가)",
+        "section": "양념"
+      },
+      {
+        "name": "다진 마늘",
+        "quantity_text": "0.5큰술",
+        "original_text": "다진 마늘 0.5큰술",
+        "section": "양념"
+      },
+      {
+        "name": "고춧가루",
+        "quantity_text": "0.5큰술",
+        "original_text": "고춧가루 0.5큰술",
+        "section": "양념"
+      },
+      {
+        "name": "후추",
+        "quantity_text": "약간",
+        "original_text": "후추 약간",
+        "section": "양념"
+      },
+      {
+        "name": "참기름",
+        "quantity_text": "0.5큰술",
+        "original_text": "참기름 0.5큰술",
+        "section": "양념"
+      }
+    ],
+    "steps": [
+      "닭가슴살은 한입 크기로 깍둑썰기하고, 양파·대파·청양고추는 먹기 좋게 썰어 준비합니다.",
+      "볼에 진간장, 식초, 설탕, 굴소스, 다진 마늘, 고춧가루, 후추를 섞어 양념장을 만듭니다.",
+      "팬에 식용유를 두르고 닭가슴살을 넣어 중불에서 노릇하게 익혀줍니다.",
+      "양파, 대파, 청양고추를 넣고 1분간 볶다가 양념장을 붓고 졸이듯 1분간 볶습니다.",
+      "견과류와 참기름을 넣고 가볍게 섞어 마무리합니다."
+    ]
+  },
+  {
+    "id": "chinese-14",
+    "name": "어묵 깐풍 스타일 볶음",
+    "category": "중식",
+    "description": "사용자가 제공한 레시피",
+    "difficulty": "미기재",
+    "time_minutes": null,
+    "servings": null,
+    "image": "assets/recipes/chinese-14.png",
+    "image_note": "AI 생성 참고 이미지 · 실제 완성 모습과 다를 수 있습니다.",
+    "tip": "원문 분량입니다. 인분과 총 조리 시간은 제공되지 않았습니다.",
+    "source": "user",
+    "ingredients": [
+      {
+        "name": "사각어묵",
+        "quantity_text": "3장",
+        "original_text": "사각어묵 3장",
+        "section": "재료"
+      },
+      {
+        "name": "양파",
+        "quantity_text": "1/4개",
+        "original_text": "양파 1/4개",
+        "section": "재료"
+      },
+      {
+        "name": "대파",
+        "quantity_text": "1/3대",
+        "original_text": "대파 1/3대",
+        "section": "재료"
+      },
+      {
+        "name": "청양고추",
+        "quantity_text": "1개 (생략 가능)",
+        "original_text": "청양고추 1개 (생략 가능)",
+        "section": "재료"
+      },
+      {
+        "name": "식용유",
+        "quantity_text": "1.5큰술",
+        "original_text": "식용유 1.5큰술",
+        "section": "재료"
+      },
+      {
+        "name": "진간장",
+        "quantity_text": "1.5큰술",
+        "original_text": "진간장 1.5큰술",
+        "section": "양념"
+      },
+      {
+        "name": "식초",
+        "quantity_text": "1.5큰술",
+        "original_text": "식초 1.5큰술",
+        "section": "양념"
+      },
+      {
+        "name": "설탕",
+        "quantity_text": "1.5큰술",
+        "original_text": "설탕 1.5큰술",
+        "section": "양념"
+      },
+      {
+        "name": "다진 마늘",
+        "quantity_text": "0.5큰술",
+        "original_text": "다진 마늘 0.5큰술",
+        "section": "양념"
+      },
+      {
+        "name": "고춧가루",
+        "quantity_text": "0.5큰술",
+        "original_text": "고춧가루 0.5큰술",
+        "section": "양념"
+      },
+      {
+        "name": "물",
+        "quantity_text": "2큰술",
+        "original_text": "물 2큰술",
+        "section": "양념"
+      },
+      {
+        "name": "통깨",
+        "quantity_text": "약간",
+        "original_text": "통깨 약간",
+        "section": "양념"
+      }
+    ],
+    "steps": [
+      "어묵은 한입 크기로 썰고, 양파는 채 썰며, 대파와 청양고추는 잘게 다져 준비합니다.",
+      "볼에 진간장, 식초, 설탕, 다진 마늘, 고춧가루, 물을 섞어 양념장을 만듭니다.",
+      "팬에 식용유를 두르고 어묵을 넣어 중불에서 노릇하게 볶아줍니다.",
+      "다진 대파, 청양고추, 양파를 넣고 30초간 볶은 뒤 양념장을 붓습니다.",
+      "소스가 자작하게 졸아들면 통깨를 뿌려 마무리합니다."
+    ]
+  },
+  {
+    "id": "chinese-15",
+    "name": "볶음 우동 (중화풍 간장 볶음면)",
+    "category": "중식",
+    "description": "사용자가 제공한 레시피",
+    "difficulty": "미기재",
+    "time_minutes": null,
+    "servings": null,
+    "image": "assets/recipes/chinese-15.png",
+    "image_note": "AI 생성 참고 이미지 · 실제 완성 모습과 다를 수 있습니다.",
+    "tip": "원문 분량입니다. 인분과 총 조리 시간은 제공되지 않았습니다.",
+    "source": "user",
+    "ingredients": [
+      {
+        "name": "냉동 우동면",
+        "quantity_text": "1인분",
+        "original_text": "냉동 우동면 1인분",
+        "section": "재료"
+      },
+      {
+        "name": "양배추",
+        "quantity_text": "1줌",
+        "original_text": "양배추 1줌",
+        "section": "재료"
+      },
+      {
+        "name": "양파",
+        "quantity_text": "1/4개",
+        "original_text": "양파 1/4개",
+        "section": "재료"
+      },
+      {
+        "name": "베이컨",
+        "quantity_text": "2줄 (대체: 어묵 1장 또는 닭가슴살 약간)",
+        "original_text": "베이컨 2줄 (대체: 어묵 1장 또는 닭가슴살 약간)",
+        "section": "재료"
+      },
+      {
+        "name": "식용유",
+        "quantity_text": "1큰술",
+        "original_text": "식용유 1큰술",
+        "section": "재료"
+      },
+      {
+        "name": "굴소스",
+        "quantity_text": "1큰술 (대체: 진간장 1큰술)",
+        "original_text": "굴소스 1큰술 (대체: 진간장 1큰술)",
+        "section": "양념"
+      },
+      {
+        "name": "진간장",
+        "quantity_text": "0.5큰술",
+        "original_text": "진간장 0.5큰술",
+        "section": "양념"
+      },
+      {
+        "name": "설탕",
+        "quantity_text": "0.5작은술",
+        "original_text": "설탕 0.5작은술",
+        "section": "양념"
+      },
+      {
+        "name": "다진 마늘",
+        "quantity_text": "0.5큰술",
+        "original_text": "다진 마늘 0.5큰술",
+        "section": "양념"
+      },
+      {
+        "name": "후추",
+        "quantity_text": "약간",
+        "original_text": "후추 약간",
+        "section": "양념"
+      },
+      {
+        "name": "참기름",
+        "quantity_text": "0.5큰술",
+        "original_text": "참기름 0.5큰술",
+        "section": "양념"
+      },
+      {
+        "name": "가쓰오부시 또는 통깨",
+        "quantity_text": "약간(생략 가능)",
+        "original_text": "가쓰오부시 또는 통깨 약간(생략 가능)",
+        "section": "양념"
+      }
+    ],
+    "steps": [
+      "양배추와 양파는 채 썰고, 베이컨은 한입 크기로 자르며, 우동면은 뜨거운 물에 1분간 담가 풀어줍니다.",
+      "팬에 식용유를 두르고 다진 마늘, 베이컨, 양파, 양배추를 넣어 중불에서 1~2분간 볶습니다.",
+      "물기를 뺀 우동면을 넣고 굴소스, 진간장, 설탕, 후추를 넣어 면에 양념이 배도록 2분간 볶습니다.",
+      "불을 끄고 참기름을 두른 뒤 통깨를 뿌려 마무리합니다."
+    ]
+  },
+  {
+    "id": "chinese-16",
+    "name": "배추 두부 볶음",
+    "category": "중식",
+    "description": "사용자가 제공한 레시피",
+    "difficulty": "미기재",
+    "time_minutes": null,
+    "servings": null,
+    "image": "assets/recipes/chinese-16.png",
+    "image_note": "AI 생성 참고 이미지 · 실제 완성 모습과 다를 수 있습니다.",
+    "tip": "원문 분량입니다. 인분과 총 조리 시간은 제공되지 않았습니다.",
+    "source": "user",
+    "ingredients": [
+      {
+        "name": "알배추 또는 배추잎",
+        "quantity_text": "4장",
+        "original_text": "알배추 또는 배추잎 4장",
+        "section": "재료"
+      },
+      {
+        "name": "두부",
+        "quantity_text": "1/2모",
+        "original_text": "두부 1/2모",
+        "section": "재료"
+      },
+      {
+        "name": "대파",
+        "quantity_text": "1/3대",
+        "original_text": "대파 1/3대",
+        "section": "재료"
+      },
+      {
+        "name": "식용유",
+        "quantity_text": "1큰술",
+        "original_text": "식용유 1큰술",
+        "section": "재료"
+      },
+      {
+        "name": "굴소스",
+        "quantity_text": "1큰술 (대체: 진간장 1큰술)",
+        "original_text": "굴소스 1큰술 (대체: 진간장 1큰술)",
+        "section": "양념"
+      },
+      {
+        "name": "다진 마늘",
+        "quantity_text": "0.5큰술",
+        "original_text": "다진 마늘 0.5큰술",
+        "section": "양념"
+      },
+      {
+        "name": "설탕",
+        "quantity_text": "0.5작은술",
+        "original_text": "설탕 0.5작은술",
+        "section": "양념"
+      },
+      {
+        "name": "물",
+        "quantity_text": "3큰술",
+        "original_text": "물 3큰술",
+        "section": "양념"
+      },
+      {
+        "name": "후추",
+        "quantity_text": "약간",
+        "original_text": "후추 약간",
+        "section": "양념"
+      },
+      {
+        "name": "참기름",
+        "quantity_text": "0.5큰술",
+        "original_text": "참기름 0.5큰술",
+        "section": "양념"
+      }
+    ],
+    "steps": [
+      "두부는 한입 크기로 썰고, 배추는 먹기 좋게 썰며, 대파는 송송 썰어 준비합니다.",
+      "팬에 식용유를 두르고 대파와 다진 마늘을 넣어 약불에서 향을 낸 뒤 배추를 넣고 1분간 볶습니다.",
+      "두부를 넣고 부서지지 않게 살살 볶아줍니다.",
+      "굴소스, 설탕, 물 3큰술, 후추를 넣고 중불에서 배추와 두부에 간이 배도록 2분간 조리듯 볶습니다.",
+      "참기름을 둘러 마무리합니다."
+    ]
+  },
+  {
+    "id": "japanese-06",
+    "name": "규동 (소고기 덮밥)",
+    "category": "일식",
+    "description": "사용자가 제공한 레시피",
+    "difficulty": "미기재",
+    "time_minutes": null,
+    "servings": null,
+    "image": "assets/recipes/japanese-06.png",
+    "image_note": "AI 생성 참고 이미지 · 실제 완성 모습과 다를 수 있습니다.",
+    "tip": "원문 분량입니다. 인분과 총 조리 시간은 제공되지 않았습니다.",
+    "source": "user",
+    "ingredients": [
+      {
+        "name": "소고기 불고기용 또는 샤브샤브용",
+        "quantity_text": "150g",
+        "original_text": "소고기 불고기용 또는 샤브샤브용 150g",
+        "section": "재료"
+      },
+      {
+        "name": "양파",
+        "quantity_text": "1/2개",
+        "original_text": "양파 1/2개",
+        "section": "재료"
+      },
+      {
+        "name": "대파",
+        "quantity_text": "약간",
+        "original_text": "대파 약간",
+        "section": "재료"
+      },
+      {
+        "name": "밥",
+        "quantity_text": "1공기",
+        "original_text": "밥 1공기",
+        "section": "재료"
+      },
+      {
+        "name": "식용유",
+        "quantity_text": "0.5큰술",
+        "original_text": "식용유 0.5큰술",
+        "section": "재료"
+      },
+      {
+        "name": "간장",
+        "quantity_text": "2큰술",
+        "original_text": "간장 2큰술",
+        "section": "양념"
+      },
+      {
+        "name": "맛술",
+        "quantity_text": "2큰술 (대체: 설탕 0.5큰술 + 물 1.5큰술)",
+        "original_text": "맛술 2큰술 (대체: 설탕 0.5큰술 + 물 1.5큰술)",
+        "section": "양념"
+      },
+      {
+        "name": "설탕",
+        "quantity_text": "1큰술",
+        "original_text": "설탕 1큰술",
+        "section": "양념"
+      },
+      {
+        "name": "물",
+        "quantity_text": "100ml",
+        "original_text": "물 100ml",
+        "section": "양념"
+      },
+      {
+        "name": "다진 마늘",
+        "quantity_text": "0.5작은술(생략 가능)",
+        "original_text": "다진 마늘 0.5작은술(생략 가능)",
+        "section": "양념"
+      },
+      {
+        "name": "통깨",
+        "quantity_text": "약간",
+        "original_text": "통깨 약간",
+        "section": "양념"
+      },
+      {
+        "name": "초생강 또는 단무지",
+        "quantity_text": "약간(생략 가능)",
+        "original_text": "초생강 또는 단무지 약간(생략 가능)",
+        "section": "양념"
+      }
+    ],
+    "steps": [
+      "양파는 얇게 채 썰고, 대파는 송송 썰며, 소고기는 한입 크기로 썰어 준비합니다.",
+      "팬에 물 100ml, 간장, 맛술, 설탕을 넣고 끓어오르면 채 썬 양파를 넣어 투명해질 때까지 2분간 끓입니다.",
+      "소고기를 넣고 젓가락으로 풀어주며 붉은기가 사라질 때까지 2~3분간 조리듯 끓입니다.",
+      "국물이 자작하게 남으면 불을 끄고 그릇에 담은 밥 위에 소고기와 양파, 국물을 얹습니다.",
+      "대파와 통깨를 뿌려 마무리합니다."
+    ]
+  },
+  {
+    "id": "japanese-07",
+    "name": "오야코동 (닭고기 계란 덮밥)",
+    "category": "일식",
+    "description": "사용자가 제공한 레시피",
+    "difficulty": "미기재",
+    "time_minutes": null,
+    "servings": null,
+    "image": "assets/recipes/japanese-07.png",
+    "image_note": "AI 생성 참고 이미지 · 실제 완성 모습과 다를 수 있습니다.",
+    "tip": "원문 분량입니다. 인분과 총 조리 시간은 제공되지 않았습니다.",
+    "source": "user",
+    "ingredients": [
+      {
+        "name": "닭다리살 또는 닭가슴살",
+        "quantity_text": "150g",
+        "original_text": "닭다리살 또는 닭가슴살 150g",
+        "section": "재료"
+      },
+      {
+        "name": "계란",
+        "quantity_text": "2개",
+        "original_text": "계란 2개",
+        "section": "재료"
+      },
+      {
+        "name": "양파",
+        "quantity_text": "1/4개",
+        "original_text": "양파 1/4개",
+        "section": "재료"
+      },
+      {
+        "name": "대파",
+        "quantity_text": "1/3대",
+        "original_text": "대파 1/3대",
+        "section": "재료"
+      },
+      {
+        "name": "밥",
+        "quantity_text": "1공기",
+        "original_text": "밥 1공기",
+        "section": "재료"
+      },
+      {
+        "name": "식용유",
+        "quantity_text": "0.5큰술",
+        "original_text": "식용유 0.5큰술",
+        "section": "재료"
+      },
+      {
+        "name": "간장",
+        "quantity_text": "2큰술",
+        "original_text": "간장 2큰술",
+        "section": "양념"
+      },
+      {
+        "name": "맛술",
+        "quantity_text": "2큰술 (대체: 설탕 0.5큰술 + 물 1.5큰술)",
+        "original_text": "맛술 2큰술 (대체: 설탕 0.5큰술 + 물 1.5큰술)",
+        "section": "양념"
+      },
+      {
+        "name": "설탕",
+        "quantity_text": "0.5큰술",
+        "original_text": "설탕 0.5큰술",
+        "section": "양념"
+      },
+      {
+        "name": "물",
+        "quantity_text": "80ml",
+        "original_text": "물 80ml",
+        "section": "양념"
+      },
+      {
+        "name": "통깨",
+        "quantity_text": "약간",
+        "original_text": "통깨 약간",
+        "section": "양념"
+      }
+    ],
+    "steps": [
+      "닭고기는 한입 크기로 썰고, 양파는 얇게 채 썰며, 대파는 송송 썰어 준비합니다.",
+      "볼에 계란 2개를 깨 넣고 흰자와 노른자가 완전히 섞이지 않도록 젓가락으로 대충 풀어둡니다.",
+      "팬에 물 80ml, 간장, 맛술, 설탕을 넣고 끓어오르면 닭고기와 양파를 넣어 닭고기가 익을 때까지 3~4분간 끓입니다.",
+      "대파를 올린 뒤 풀어둔 계란물을 빙 둘러 붓고 뚜껑을 덮어 약불에서 1분간 익힙니다.",
+      "계란이 반숙 상태로 촉촉하게 익으면 불을 끄고 밥 위에 미끄러뜨리듯 얹은 뒤 통깨를 뿌려 마무리합니다."
+    ]
+  },
+  {
+    "id": "japanese-08",
+    "name": "가츠동 (돈가스 계란 덮밥)",
+    "category": "일식",
+    "description": "사용자가 제공한 레시피",
+    "difficulty": "미기재",
+    "time_minutes": null,
+    "servings": null,
+    "image": "assets/recipes/japanese-08.png",
+    "image_note": "AI 생성 참고 이미지 · 실제 완성 모습과 다를 수 있습니다.",
+    "tip": "원문 분량입니다. 인분과 총 조리 시간은 제공되지 않았습니다.",
+    "source": "user",
+    "ingredients": [
+      {
+        "name": "시판 돈가스",
+        "quantity_text": "1장",
+        "original_text": "시판 돈가스 1장",
+        "section": "재료"
+      },
+      {
+        "name": "계란",
+        "quantity_text": "2개",
+        "original_text": "계란 2개",
+        "section": "재료"
+      },
+      {
+        "name": "양파",
+        "quantity_text": "1/4개",
+        "original_text": "양파 1/4개",
+        "section": "재료"
+      },
+      {
+        "name": "대파",
+        "quantity_text": "약간",
+        "original_text": "대파 약간",
+        "section": "재료"
+      },
+      {
+        "name": "밥",
+        "quantity_text": "1공기",
+        "original_text": "밥 1공기",
+        "section": "재료"
+      },
+      {
+        "name": "식용유",
+        "quantity_text": "적당량",
+        "original_text": "식용유 적당량",
+        "section": "재료"
+      },
+      {
+        "name": "간장",
+        "quantity_text": "2큰술",
+        "original_text": "간장 2큰술",
+        "section": "양념"
+      },
+      {
+        "name": "맛술",
+        "quantity_text": "2큰술 (대체: 설탕 0.5큰술 + 물 1.5큰술)",
+        "original_text": "맛술 2큰술 (대체: 설탕 0.5큰술 + 물 1.5큰술)",
+        "section": "양념"
+      },
+      {
+        "name": "설탕",
+        "quantity_text": "0.5큰술",
+        "original_text": "설탕 0.5큰술",
+        "section": "양념"
+      },
+      {
+        "name": "물",
+        "quantity_text": "100ml",
+        "original_text": "물 100ml",
+        "section": "양념"
+      },
+      {
+        "name": "통깨",
+        "quantity_text": "약간",
+        "original_text": "통깨 약간",
+        "section": "양념"
+      }
+    ],
+    "steps": [
+      "돈가스를 팬에 식용유를 두르고 바삭하게 구운 뒤 먹기 좋은 크기로 썰어 준비합니다.",
+      "양파는 얇게 채 썰고, 대파는 송송 썰며, 볼에 계란 2개를 대충 풀어둡니다.",
+      "팬에 물 100ml, 간장, 맛술, 설탕을 넣고 끓어오르면 채 썬 양파를 넣어 1분간 끓입니다.",
+      "썰어둔 돈가스를 양파 위에 올리고 계란물을 돌려 부은 뒤 대파를 뿌려 약불에서 1분간 익힙니다.",
+      "계란이 반숙으로 익으면 밥 위에 얹고 통깨를 뿌려 마무리합니다."
+    ]
+  },
+  {
+    "id": "japanese-09",
+    "name": "부타동 (일본식 돼지고기 덮밥)",
+    "category": "일식",
+    "description": "사용자가 제공한 레시피",
+    "difficulty": "미기재",
+    "time_minutes": null,
+    "servings": null,
+    "image": "assets/recipes/japanese-09.png",
+    "image_note": "AI 생성 참고 이미지 · 실제 완성 모습과 다를 수 있습니다.",
+    "tip": "원문 분량입니다. 인분과 총 조리 시간은 제공되지 않았습니다.",
+    "source": "user",
+    "ingredients": [
+      {
+        "name": "돼지고기 삼겹살 또는 목살",
+        "quantity_text": "150g",
+        "original_text": "돼지고기 삼겹살 또는 목살 150g",
+        "section": "재료"
+      },
+      {
+        "name": "대파",
+        "quantity_text": "1/3대",
+        "original_text": "대파 1/3대",
+        "section": "재료"
+      },
+      {
+        "name": "밥",
+        "quantity_text": "1공기",
+        "original_text": "밥 1공기",
+        "section": "재료"
+      },
+      {
+        "name": "식용유",
+        "quantity_text": "0.5큰술",
+        "original_text": "식용유 0.5큰술",
+        "section": "재료"
+      },
+      {
+        "name": "간장",
+        "quantity_text": "2큰술",
+        "original_text": "간장 2큰술",
+        "section": "양념"
+      },
+      {
+        "name": "맛술",
+        "quantity_text": "2큰술 (대체: 설탕 0.5큰술 + 물 1.5큰술)",
+        "original_text": "맛술 2큰술 (대체: 설탕 0.5큰술 + 물 1.5큰술)",
+        "section": "양념"
+      },
+      {
+        "name": "설탕",
+        "quantity_text": "1큰술",
+        "original_text": "설탕 1큰술",
+        "section": "양념"
+      },
+      {
+        "name": "다진 마늘",
+        "quantity_text": "0.5큰술",
+        "original_text": "다진 마늘 0.5큰술",
+        "section": "양념"
+      },
+      {
+        "name": "물",
+        "quantity_text": "3큰술",
+        "original_text": "물 3큰술",
+        "section": "양념"
+      },
+      {
+        "name": "후추",
+        "quantity_text": "약간",
+        "original_text": "후추 약간",
+        "section": "양념"
+      },
+      {
+        "name": "통깨",
+        "quantity_text": "약간",
+        "original_text": "통깨 약간",
+        "section": "양념"
+      }
+    ],
+    "steps": [
+      "돼지고기는 한입 크기로 썰고, 대파는 송송 썰어 준비합니다.",
+      "팬에 식용유를 두르고 돼지고기를 넣어 중불에서 노릇하게 구워줍니다.",
+      "고기가 익으면 다진 마늘을 넣고 30초간 볶아 향을 냅니다.",
+      "간장, 맛술, 설탕, 물 3큰술, 후추를 넣고 양념이 윤기 나게 졸아들 때까지 1~2분간 볶습니다.",
+      "그릇에 담은 밥 위에 고기를 올리고 대파와 통깨를 뿌려 마무리합니다."
+    ]
+  },
+  {
+    "id": "japanese-10",
+    "name": "참치마요동 (일본식 참치 덮밥)",
+    "category": "일식",
+    "description": "사용자가 제공한 레시피",
+    "difficulty": "미기재",
+    "time_minutes": null,
+    "servings": null,
+    "image": "assets/recipes/japanese-10.png",
+    "image_note": "AI 생성 참고 이미지 · 실제 완성 모습과 다를 수 있습니다.",
+    "tip": "원문 분량입니다. 인분과 총 조리 시간은 제공되지 않았습니다.",
+    "source": "user",
+    "ingredients": [
+      {
+        "name": "참치캔",
+        "quantity_text": "100g(1캔)",
+        "original_text": "참치캔 100g(1캔)",
+        "section": "재료"
+      },
+      {
+        "name": "계란",
+        "quantity_text": "1개",
+        "original_text": "계란 1개",
+        "section": "재료"
+      },
+      {
+        "name": "양파",
+        "quantity_text": "1/4개",
+        "original_text": "양파 1/4개",
+        "section": "재료"
+      },
+      {
+        "name": "대파 또는 쪽파",
+        "quantity_text": "약간",
+        "original_text": "대파 또는 쪽파 약간",
+        "section": "재료"
+      },
+      {
+        "name": "밥",
+        "quantity_text": "1공기",
+        "original_text": "밥 1공기",
+        "section": "재료"
+      },
+      {
+        "name": "식용유",
+        "quantity_text": "0.5큰술",
+        "original_text": "식용유 0.5큰술",
+        "section": "재료"
+      },
+      {
+        "name": "마요네즈",
+        "quantity_text": "2큰술",
+        "original_text": "마요네즈 2큰술",
+        "section": "양념"
+      },
+      {
+        "name": "간장",
+        "quantity_text": "1큰술",
+        "original_text": "간장 1큰술",
+        "section": "양념"
+      },
+      {
+        "name": "설탕",
+        "quantity_text": "0.5큰술",
+        "original_text": "설탕 0.5큰술",
+        "section": "양념"
+      },
+      {
+        "name": "물",
+        "quantity_text": "2큰술",
+        "original_text": "물 2큰술",
+        "section": "양념"
+      },
+      {
+        "name": "후추",
+        "quantity_text": "약간",
+        "original_text": "후추 약간",
+        "section": "양념"
+      },
+      {
+        "name": "김가루",
+        "quantity_text": "약간",
+        "original_text": "김가루 약간",
+        "section": "양념"
+      },
+      {
+        "name": "통깨",
+        "quantity_text": "약간",
+        "original_text": "통깨 약간",
+        "section": "양념"
+      }
+    ],
+    "steps": [
+      "참치캔은 기름을 가볍게 빼고, 양파는 얇게 채 썰며, 대파는 송송 썰어 준비합니다.",
+      "볼에 기름 뺀 참치와 마요네즈, 후추를 넣고 섞어 참치마요를 만듭니다.",
+      "팬에 물 2큰술, 간장, 설탕을 넣고 끓어오르면 양파를 넣어 1분간 졸인 뒤 밥 위에 올립니다.",
+      "같은 팬에 식용유를 살짝 두르고 계란 1개를 깨 넣어 반숙 프라이로 익혀 밥 위에 올립니다.",
+      "참치마요, 대파, 김가루, 통깨를 올려 마무리합니다."
+    ]
+  },
+  {
+    "id": "japanese-11",
+    "name": "미소 된장국 (일본식 된장국)",
+    "category": "일식",
+    "description": "사용자가 제공한 레시피",
+    "difficulty": "미기재",
+    "time_minutes": null,
+    "servings": null,
+    "image": "assets/recipes/japanese-11.png",
+    "image_note": "AI 생성 참고 이미지 · 실제 완성 모습과 다를 수 있습니다.",
+    "tip": "원문 분량입니다. 인분과 총 조리 시간은 제공되지 않았습니다.",
+    "source": "user",
+    "ingredients": [
+      {
+        "name": "두부",
+        "quantity_text": "1/4모",
+        "original_text": "두부 1/4모",
+        "section": "재료"
+      },
+      {
+        "name": "대파",
+        "quantity_text": "1/4대",
+        "original_text": "대파 1/4대",
+        "section": "재료"
+      },
+      {
+        "name": "미역",
+        "quantity_text": "약간(생략 가능)",
+        "original_text": "미역 약간(생략 가능)",
+        "section": "재료"
+      },
+      {
+        "name": "물",
+        "quantity_text": "350ml",
+        "original_text": "물 350ml",
+        "section": "재료"
+      },
+      {
+        "name": "일본 된장(미소)",
+        "quantity_text": "1큰술 (대체: 일반 된장 0.7큰술 + 설탕 0.3작은술)",
+        "original_text": "일본 된장(미소) 1큰술 (대체: 일반 된장 0.7큰술 + 설탕 0.3작은술)",
+        "section": "양념"
+      },
+      {
+        "name": "가쓰오부시 또는 혼다시",
+        "quantity_text": "0.5작은술 (대체: 국간장 0.5작은술 또는 생략 가능)",
+        "original_text": "가쓰오부시 또는 혼다시 0.5작은술 (대체: 국간장 0.5작은술 또는 생략 가능)",
+        "section": "양념"
+      }
+    ],
+    "steps": [
+      "두부는 작은 깍둑썰기하고, 대파는 송송 썰며, 미역은 물에 살짝 불려 먹기 좋게 자릅니다.",
+      "냄비에 물 350ml와 혼다시(또는 국간장)를 넣고 끓어오르면 두부와 미역을 넣습니다.",
+      "한소끔 끓으면 불을 약불로 줄이고 체나 숟가락을 이용해 된장을 국물에 풀어줍니다. (된장을 넣은 뒤에는 팔팔 끓이지 않고 약불에서 살짝만 끓입니다.)",
+      "대파를 넣고 10초간 더 데운 뒤 불을 끄고 마무리합니다."
+    ]
+  },
+  {
+    "id": "japanese-12",
+    "name": "오코노미야키 (양배추 부침개)",
+    "category": "일식",
+    "description": "사용자가 제공한 레시피",
+    "difficulty": "미기재",
+    "time_minutes": null,
+    "servings": null,
+    "image": "assets/recipes/japanese-12.png",
+    "image_note": "AI 생성 참고 이미지 · 실제 완성 모습과 다를 수 있습니다.",
+    "tip": "원문 분량입니다. 인분과 총 조리 시간은 제공되지 않았습니다.",
+    "source": "user",
+    "ingredients": [
+      {
+        "name": "양배추",
+        "quantity_text": "1.5컵(채 썬 것)",
+        "original_text": "양배추 1.5컵(채 썬 것)",
+        "section": "재료"
+      },
+      {
+        "name": "계란",
+        "quantity_text": "1개",
+        "original_text": "계란 1개",
+        "section": "재료"
+      },
+      {
+        "name": "베이컨",
+        "quantity_text": "2줄 (대체: 스팸 또는 새우살 적당량)",
+        "original_text": "베이컨 2줄 (대체: 스팸 또는 새우살 적당량)",
+        "section": "재료"
+      },
+      {
+        "name": "식용유",
+        "quantity_text": "1큰술",
+        "original_text": "식용유 1큰술",
+        "section": "재료"
+      },
+      {
+        "name": "부침가루 또는 밀가루",
+        "quantity_text": "4큰술",
+        "original_text": "부침가루 또는 밀가루 4큰술",
+        "section": "양념"
+      },
+      {
+        "name": "물",
+        "quantity_text": "3큰술",
+        "original_text": "물 3큰술",
+        "section": "양념"
+      },
+      {
+        "name": "소금",
+        "quantity_text": "1꼬집",
+        "original_text": "소금 1꼬집",
+        "section": "양념"
+      },
+      {
+        "name": "돈가스 소스",
+        "quantity_text": "적당량",
+        "original_text": "돈가스 소스 적당량",
+        "section": "양념"
+      },
+      {
+        "name": "마요네즈",
+        "quantity_text": "적당량",
+        "original_text": "마요네즈 적당량",
+        "section": "양념"
+      },
+      {
+        "name": "가쓰오부시",
+        "quantity_text": "약간(생략 가능)",
+        "original_text": "가쓰오부시 약간(생략 가능)",
+        "section": "양념"
+      }
+    ],
+    "steps": [
+      "양배추는 가늘게 채 썰고, 베이컨은 한입 크기로 자릅니다.",
+      "볼에 부침가루, 물, 소금, 계란 1개를 넣고 섞은 뒤 채 썬 양배추를 넣어 버무립니다.",
+      "달군 팬에 식용유를 두르고 반죽을 도톰하게 원형으로 펴 올린 뒤 위에 베이컨을 올립니다.",
+      "중약불에서 3~4분간 굽다가 바닥면이 노릇해지면 뒤집어 3분간 더 익혀 접시에 담습니다.",
+      "위에 돈가스 소스와 마요네즈를 지그재그로 뿌리고 가쓰오부시를 올려 마무리합니다."
+    ]
+  },
+  {
+    "id": "japanese-13",
+    "name": "계란말이 (다마고야키 스타일)",
+    "category": "일식",
+    "description": "사용자가 제공한 레시피",
+    "difficulty": "미기재",
+    "time_minutes": null,
+    "servings": null,
+    "image": "assets/recipes/japanese-13.png",
+    "image_note": "AI 생성 참고 이미지 · 실제 완성 모습과 다를 수 있습니다.",
+    "tip": "원문 분량입니다. 인분과 총 조리 시간은 제공되지 않았습니다.",
+    "source": "user",
+    "ingredients": [
+      {
+        "name": "계란",
+        "quantity_text": "3개",
+        "original_text": "계란 3개",
+        "section": "재료"
+      },
+      {
+        "name": "대파",
+        "quantity_text": "약간",
+        "original_text": "대파 약간",
+        "section": "재료"
+      },
+      {
+        "name": "식용유",
+        "quantity_text": "1큰술",
+        "original_text": "식용유 1큰술",
+        "section": "재료"
+      },
+      {
+        "name": "간장",
+        "quantity_text": "0.5큰술",
+        "original_text": "간장 0.5큰술",
+        "section": "양념"
+      },
+      {
+        "name": "설탕",
+        "quantity_text": "0.5큰술",
+        "original_text": "설탕 0.5큰술",
+        "section": "양념"
+      },
+      {
+        "name": "맛술",
+        "quantity_text": "1큰술 (대체: 물 1큰술 + 설탕 0.3작은술)",
+        "original_text": "맛술 1큰술 (대체: 물 1큰술 + 설탕 0.3작은술)",
+        "section": "양념"
+      },
+      {
+        "name": "소금",
+        "quantity_text": "1꼬집",
+        "original_text": "소금 1꼬집",
+        "section": "양념"
+      }
+    ],
+    "steps": [
+      "대파는 아주 잘게 다져 준비합니다.",
+      "볼에 계란 3개, 간장, 설탕, 맛술, 소금, 다진 대파를 넣고 알끈이 풀리도록 잘 섞어줍니다.",
+      "약불로 달군 팬에 식용유를 두르고 키친타월로 얇게 닦아낸 뒤 계란물의 1/3을 붓습니다.",
+      "계란이 반쯤 익으면 끝에서부터 돌돌 말아 한쪽으로 밀어두고, 빈 곳에 다시 계란물을 부어 이어 말아줍니다.",
+      "남은 계란물까지 모두 말아 속까지 익힌 뒤 한입 크기로 썰어 마무리합니다."
+    ]
+  },
+  {
+    "id": "japanese-14",
+    "name": "명란 마요 계란밥 (간장 대신 명란 활용)",
+    "category": "일식",
+    "description": "사용자가 제공한 레시피",
+    "difficulty": "미기재",
+    "time_minutes": null,
+    "servings": null,
+    "image": "assets/recipes/japanese-14.png",
+    "image_note": "AI 생성 참고 이미지 · 실제 완성 모습과 다를 수 있습니다.",
+    "tip": "원문 분량입니다. 인분과 총 조리 시간은 제공되지 않았습니다.",
+    "source": "user",
+    "ingredients": [
+      {
+        "name": "밥",
+        "quantity_text": "1공기",
+        "original_text": "밥 1공기",
+        "section": "재료"
+      },
+      {
+        "name": "계란",
+        "quantity_text": "1개",
+        "original_text": "계란 1개",
+        "section": "재료"
+      },
+      {
+        "name": "명란젓",
+        "quantity_text": "1/2줄 (대체: 날치알 또는 참치 약간)",
+        "original_text": "명란젓 1/2줄 (대체: 날치알 또는 참치 약간)",
+        "section": "재료"
+      },
+      {
+        "name": "김가루",
+        "quantity_text": "약간",
+        "original_text": "김가루 약간",
+        "section": "재료"
+      },
+      {
+        "name": "식용유",
+        "quantity_text": "0.5큰술",
+        "original_text": "식용유 0.5큰술",
+        "section": "재료"
+      },
+      {
+        "name": "마요네즈",
+        "quantity_text": "1큰술",
+        "original_text": "마요네즈 1큰술",
+        "section": "양념"
+      },
+      {
+        "name": "간장",
+        "quantity_text": "0.5큰술",
+        "original_text": "간장 0.5큰술",
+        "section": "양념"
+      },
+      {
+        "name": "참기름",
+        "quantity_text": "0.5큰술",
+        "original_text": "참기름 0.5큰술",
+        "section": "양념"
+      },
+      {
+        "name": "통깨",
+        "quantity_text": "약간",
+        "original_text": "통깨 약간",
+        "section": "양념"
+      }
+    ],
+    "steps": [
+      "명란젓은 칼등이나 숟가락으로 껍질을 벗겨 알맹이만 발라냅니다.",
+      "팬에 식용유를 두르고 계란 1개를 깨 넣어 반숙 프라이로 익혀줍니다.",
+      "그릇에 따뜻한 밥을 담고 간장 0.5큰술과 참기름 0.5큰술을 넣어 가볍게 섞습니다.",
+      "밥 위에 반숙 계란프라이와 명란젓, 김가루, 통깨를 올립니다.",
+      "마요네즈를 뿌려 취향껏 비벼 먹으며 마무리합니다."
+    ]
+  },
+  {
+    "id": "japanese-15",
+    "name": "네기야키 (대파 듬뿍 부침개)",
+    "category": "일식",
+    "description": "사용자가 제공한 레시피",
+    "difficulty": "미기재",
+    "time_minutes": null,
+    "servings": null,
+    "image": "assets/recipes/japanese-15.png",
+    "image_note": "AI 생성 참고 이미지 · 실제 완성 모습과 다를 수 있습니다.",
+    "tip": "원문 분량입니다. 인분과 총 조리 시간은 제공되지 않았습니다.",
+    "source": "user",
+    "ingredients": [
+      {
+        "name": "대파",
+        "quantity_text": "1대",
+        "original_text": "대파 1대",
+        "section": "재료"
+      },
+      {
+        "name": "계란",
+        "quantity_text": "1개",
+        "original_text": "계란 1개",
+        "section": "재료"
+      },
+      {
+        "name": "오징어 또는 소고기 다진 것",
+        "quantity_text": "약간 (생략 가능)",
+        "original_text": "오징어 또는 소고기 다진 것 약간 (생략 가능)",
+        "section": "재료"
+      },
+      {
+        "name": "식용유",
+        "quantity_text": "1큰술",
+        "original_text": "식용유 1큰술",
+        "section": "재료"
+      },
+      {
+        "name": "부침가루 또는 밀가루",
+        "quantity_text": "3큰술",
+        "original_text": "부침가루 또는 밀가루 3큰술",
+        "section": "양념"
+      },
+      {
+        "name": "물",
+        "quantity_text": "2.5큰술",
+        "original_text": "물 2.5큰술",
+        "section": "양념"
+      },
+      {
+        "name": "간장",
+        "quantity_text": "0.5큰술",
+        "original_text": "간장 0.5큰술",
+        "section": "양념"
+      },
+      {
+        "name": "소금",
+        "quantity_text": "1꼬집",
+        "original_text": "소금 1꼬집",
+        "section": "양념"
+      },
+      {
+        "name": "초간장",
+        "quantity_text": "(간장 1큰술 + 식초 0.5큰술 + 설탕 0.3작은술, 찍어 먹기용)",
+        "original_text": "초간장(간장 1큰술 + 식초 0.5큰술 + 설탕 0.3작은술, 찍어 먹기용)",
+        "section": "양념"
+      }
+    ],
+    "steps": [
+      "대파는 송송 썰고, 볼에 부침가루, 물, 간장, 소금, 계란 1개를 넣고 잘 섞어 반죽을 만듭니다.",
+      "반죽에 송송 썬 대파와 재료를 넣고 골고루 섞습니다.",
+      "달군 팬에 식용유를 두르고 반죽을 얇고 넓게 펴 올립니다.",
+      "중약불에서 앞뒤로 노릇하고 바삭하게 구워 접시에 담습니다.",
+      "준비한 초간장을 곁들여 마무리합니다."
+    ]
+  },
+  {
+    "id": "dessert-01",
+    "name": "프라이팬 초간단 프렌치토스트",
+    "category": "디저트",
+    "description": "사용자가 제공한 레시피",
+    "difficulty": "미기재",
+    "time_minutes": null,
+    "servings": null,
+    "image": "assets/recipes/dessert-01.png",
+    "image_note": "AI 생성 참고 이미지 · 실제 완성 모습과 다를 수 있습니다.",
+    "tip": "원문 분량입니다. 인분과 총 조리 시간은 제공되지 않았습니다.",
+    "source": "user",
+    "ingredients": [
+      {
+        "name": "식빵",
+        "quantity_text": "2장",
+        "original_text": "식빵 2장",
+        "section": "재료"
+      },
+      {
+        "name": "계란",
+        "quantity_text": "1개",
+        "original_text": "계란 1개",
+        "section": "재료"
+      },
+      {
+        "name": "우유",
+        "quantity_text": "3큰술",
+        "original_text": "우유 3큰술",
+        "section": "재료"
+      },
+      {
+        "name": "버터",
+        "quantity_text": "1조각 (대체: 식용유 1큰술)",
+        "original_text": "버터 1조각 (대체: 식용유 1큰술)",
+        "section": "재료"
+      },
+      {
+        "name": "설탕",
+        "quantity_text": "1큰술",
+        "original_text": "설탕 1큰술",
+        "section": "양념"
+      },
+      {
+        "name": "소금",
+        "quantity_text": "1꼬집",
+        "original_text": "소금 1꼬집",
+        "section": "양념"
+      },
+      {
+        "name": "시나몬 가루",
+        "quantity_text": "약간(생략 가능)",
+        "original_text": "시나몬 가루 약간(생략 가능)",
+        "section": "양념"
+      },
+      {
+        "name": "꿀 또는 메이플 시럽",
+        "quantity_text": "적당량 (대체: 올리고당 또는 연유)",
+        "original_text": "꿀 또는 메이플 시럽 적당량 (대체: 올리고당 또는 연유)",
+        "section": "양념"
+      }
+    ],
+    "steps": [
+      "식빵 2장은 먹기 좋게 반이나 4등분으로 잘라 준비합니다.",
+      "넓은 볼이나 접시에 계란 1개, 우유 3큰술, 설탕, 소금을 넣고 설탕이 녹을 때까지 잘 섞어 계란물을 만듭니다.",
+      "계란물에 식빵을 앞뒤로 담가 속까지 촉촉하게 적셔줍니다.",
+      "약불로 달군 팬에 버터를 녹인 뒤 계란물을 입힌 식빵을 올립니다.",
+      "앞뒤로 노릇노릇하게 구워 접시에 담은 뒤 시나몬 가루와 꿀을 뿌려 마무리합니다."
+    ]
+  },
+  {
+    "id": "dessert-02",
+    "name": "전자레인지 3분 초코 머그케이크",
+    "category": "디저트",
+    "description": "사용자가 제공한 레시피",
+    "difficulty": "미기재",
+    "time_minutes": null,
+    "servings": null,
+    "image": "assets/recipes/dessert-02.png",
+    "image_note": "AI 생성 참고 이미지 · 실제 완성 모습과 다를 수 있습니다.",
+    "tip": "원문 분량입니다. 인분과 총 조리 시간은 제공되지 않았습니다.",
+    "source": "user",
+    "ingredients": [
+      {
+        "name": "핫케이크 가루",
+        "quantity_text": "4큰술 (대체: 박력분 또는 부침가루 4큰술 + 베이킹파우더 0.3작은술)",
+        "original_text": "핫케이크 가루 4큰술 (대체: 박력분 또는 부침가루 4큰술 + 베이킹파우더 0.3작은술)",
+        "section": "재료"
+      },
+      {
+        "name": "코코아 파우더",
+        "quantity_text": "1큰술 (대체: 제티 또는 미떼 1봉지)",
+        "original_text": "코코아 파우더 1큰술 (대체: 제티 또는 미떼 1봉지)",
+        "section": "재료"
+      },
+      {
+        "name": "계란",
+        "quantity_text": "1개",
+        "original_text": "계란 1개",
+        "section": "재료"
+      },
+      {
+        "name": "우유",
+        "quantity_text": "3큰술",
+        "original_text": "우유 3큰술",
+        "section": "재료"
+      },
+      {
+        "name": "식용유",
+        "quantity_text": "1큰술 (대체: 녹인 버터 1큰술)",
+        "original_text": "식용유 1큰술 (대체: 녹인 버터 1큰술)",
+        "section": "재료"
+      },
+      {
+        "name": "설탕",
+        "quantity_text": "1큰술 (제티·미떼 사용 시 생략 가능)",
+        "original_text": "설탕 1큰술 (제티·미떼 사용 시 생략 가능)",
+        "section": "양념"
+      },
+      {
+        "name": "다크초콜릿 또는 초코칩",
+        "quantity_text": "약간(생략 가능)",
+        "original_text": "다크초콜릿 또는 초코칩 약간(생략 가능)",
+        "section": "양념"
+      }
+    ],
+    "steps": [
+      "전자레인지 사용이 가능한 넉넉한 크기의 머그컵에 계란 1개, 우유, 식용유, 설탕을 넣고 포크로 잘 섞어줍니다.",
+      "핫케이크 가루와 코코아 파우더를 넣고 가루가 보이지 않을 때까지 덩어리 없이 저어 반죽을 만듭니다.",
+      "취향에 따라 반죽 가운데에 초콜릿 조각을 1~2개 쏙 넣어줍니다.",
+      "전자레인지(700W 기준)에 넣고 1분 30초~2분간 돌려 익혀줍니다. (반죽이 부풀어 오르므로 컵의 절반 정도만 채우는 것이 좋습니다.)",
+      "젓가락으로 찔러 보아 반죽이 묻어나지 않으면 꺼내어 마무리합니다."
+    ]
+  },
+  {
+    "id": "dessert-03",
+    "name": "바나나 구이 & 아이스크림 (카라멜라이즈 바나나)",
+    "category": "디저트",
+    "description": "사용자가 제공한 레시피",
+    "difficulty": "미기재",
+    "time_minutes": null,
+    "servings": null,
+    "image": "assets/recipes/dessert-03.png",
+    "image_note": "AI 생성 참고 이미지 · 실제 완성 모습과 다를 수 있습니다.",
+    "tip": "원문 분량입니다. 인분과 총 조리 시간은 제공되지 않았습니다.",
+    "source": "user",
+    "ingredients": [
+      {
+        "name": "바나나",
+        "quantity_text": "1개",
+        "original_text": "바나나 1개",
+        "section": "재료"
+      },
+      {
+        "name": "바닐라 아이스크림",
+        "quantity_text": "1스쿱 (대체: 플레인 요거트 또는 생략 가능)",
+        "original_text": "바닐라 아이스크림 1스쿱 (대체: 플레인 요거트 또는 생략 가능)",
+        "section": "재료"
+      },
+      {
+        "name": "버터",
+        "quantity_text": "0.5조각 (대체: 식용유 0.5큰술)",
+        "original_text": "버터 0.5조각 (대체: 식용유 0.5큰술)",
+        "section": "재료"
+      },
+      {
+        "name": "설탕",
+        "quantity_text": "1큰술",
+        "original_text": "설탕 1큰술",
+        "section": "양념"
+      },
+      {
+        "name": "시나몬 가루",
+        "quantity_text": "약간(생략 가능)",
+        "original_text": "시나몬 가루 약간(생략 가능)",
+        "section": "양념"
+      },
+      {
+        "name": "견과류 다진 것",
+        "quantity_text": "약간(생략 가능)",
+        "original_text": "견과류 다진 것 약간(생략 가능)",
+        "section": "양념"
+      }
+    ],
+    "steps": [
+      "바나나는 껍질을 벗긴 뒤 길게 반으로 가르거나 1.5cm 두께로 어슷 썰어 준비합니다.",
+      "약불로 달군 팬에 버터를 녹이고 바나나를 올립니다.",
+      "바나나 위에 설탕 1큰술을 골고루 뿌린 뒤 1~2분간 굽습니다.",
+      "설탕이 녹아 갈색빛을 띠며 캐러멜처럼 변하면 바나나를 뒤집어 반대쪽도 1분간 노릇하게 굽습니다.",
+      "접시에 구운 바나나를 담고 바닐라 아이스크림과 시나몬 가루, 견과류를 곁들여 마무리합니다."
+    ]
+  },
+  {
+    "id": "dessert-04",
+    "name": "식빵 러스크 (바삭한 설탕 버터 과자)",
+    "category": "디저트",
+    "description": "사용자가 제공한 레시피",
+    "difficulty": "미기재",
+    "time_minutes": null,
+    "servings": null,
+    "image": "assets/recipes/dessert-04.png",
+    "image_note": "AI 생성 참고 이미지 · 실제 완성 모습과 다를 수 있습니다.",
+    "tip": "원문 분량입니다. 인분과 총 조리 시간은 제공되지 않았습니다.",
+    "source": "user",
+    "ingredients": [
+      {
+        "name": "식빵",
+        "quantity_text": "2장",
+        "original_text": "식빵 2장",
+        "section": "재료"
+      },
+      {
+        "name": "버터",
+        "quantity_text": "1.5조각 (대체: 마가린 1.5조각)",
+        "original_text": "버터 1.5조각 (대체: 마가린 1.5조각)",
+        "section": "재료"
+      },
+      {
+        "name": "설탕",
+        "quantity_text": "1.5큰술",
+        "original_text": "설탕 1.5큰술",
+        "section": "양념"
+      },
+      {
+        "name": "파슬리 가루",
+        "quantity_text": "약간(생략 가능)",
+        "original_text": "파슬리 가루 약간(생략 가능)",
+        "section": "양념"
+      }
+    ],
+    "steps": [
+      "식빵 2장은 손가락 굵기의 막대 모양이나 한입 크기의 사각형으로 잘라 준비합니다.",
+      "자른 식빵을 전자레인지에 30초~40초간 돌려 수분을 먼저 날려줍니다.",
+      "약불로 달군 팬에 버터를 녹인 뒤 식빵 조각을 넣고 노릇하고 바삭해질 때까지 2~3분간 굴려가며 굽습니다.",
+      "불을 끄고 설탕 1.5큰술을 뿌린 뒤 팬의 잔열로 설탕이 식빵 표면에 고르게 코팅되도록 재빨리 섞어줍니다.",
+      "넓은 접시에 펼쳐 한 김 식혀 바삭하게 만든 뒤 파슬리 가루를 뿌려 마무리합니다."
+    ]
+  },
+  {
+    "id": "dessert-05",
+    "name": "사과 시나몬 조림 토스트 (초간단 애플파이 스타일)",
+    "category": "디저트",
+    "description": "사용자가 제공한 레시피",
+    "difficulty": "미기재",
+    "time_minutes": null,
+    "servings": null,
+    "image": "assets/recipes/dessert-05.png",
+    "image_note": "AI 생성 참고 이미지 · 실제 완성 모습과 다를 수 있습니다.",
+    "tip": "원문 분량입니다. 인분과 총 조리 시간은 제공되지 않았습니다.",
+    "source": "user",
+    "ingredients": [
+      {
+        "name": "사과",
+        "quantity_text": "1/2개",
+        "original_text": "사과 1/2개",
+        "section": "재료"
+      },
+      {
+        "name": "식빵",
+        "quantity_text": "2장",
+        "original_text": "식빵 2장",
+        "section": "재료"
+      },
+      {
+        "name": "버터",
+        "quantity_text": "1조각 (대체: 식용유 1큰술)",
+        "original_text": "버터 1조각 (대체: 식용유 1큰술)",
+        "section": "재료"
+      },
+      {
+        "name": "설탕",
+        "quantity_text": "1.5큰술",
+        "original_text": "설탕 1.5큰술",
+        "section": "양념"
+      },
+      {
+        "name": "레몬즙",
+        "quantity_text": "0.5작은술 (대체: 식초 몇 방울, 생략 가능)",
+        "original_text": "레몬즙 0.5작은술 (대체: 식초 몇 방울, 생략 가능)",
+        "section": "양념"
+      },
+      {
+        "name": "시나몬 가루",
+        "quantity_text": "약간(생략 가능)",
+        "original_text": "시나몬 가루 약간(생략 가능)",
+        "section": "양념"
+      }
+    ],
+    "steps": [
+      "사과는 깨끗이 씻어 껍질째 또는 껍질을 벗긴 뒤 작게 깍둑썰기합니다.",
+      "팬에 버터 0.5조각을 녹이고 썬 사과와 설탕, 레몬즙을 넣어 중약불에서 3~4분간 볶아줍니다.",
+      "사과가 투명하고 말랑하게 졸아들면 시나몬 가루를 뿌려 섞은 뒤 불을 끕니다.",
+      "다른 팬이나 마른 팬에 남은 버터를 녹여 식빵 2장을 앞뒤로 노릇하게 구워줍니다.",
+      "구운 식빵 한쪽 위에 사과 조림을 듬뿍 올리고 나머지 식빵을 덮거나 오픈 토스트 형태로 담아 마무리합니다."
+    ]
+  },
+  {
+    "id": "dessert-06",
+    "name": "전자레인지 우유 푸딩 (커스터드 푸딩)",
+    "category": "디저트",
+    "description": "사용자가 제공한 레시피",
+    "difficulty": "미기재",
+    "time_minutes": null,
+    "servings": null,
+    "image": "assets/recipes/dessert-06.png",
+    "image_note": "AI 생성 참고 이미지 · 실제 완성 모습과 다를 수 있습니다.",
+    "tip": "원문 분량입니다. 인분과 총 조리 시간은 제공되지 않았습니다.",
+    "source": "user",
+    "ingredients": [
+      {
+        "name": "계란",
+        "quantity_text": "1개",
+        "original_text": "계란 1개",
+        "section": "재료"
+      },
+      {
+        "name": "우유",
+        "quantity_text": "150ml",
+        "original_text": "우유 150ml",
+        "section": "재료"
+      },
+      {
+        "name": "설탕",
+        "quantity_text": "1.5큰술",
+        "original_text": "설탕 1.5큰술",
+        "section": "양념"
+      },
+      {
+        "name": "바닐라 익스트랙",
+        "quantity_text": "2~3방울 (대체: 바닐라 아이스크림 1큰술 녹인 것 또는 생략 가능)",
+        "original_text": "바닐라 익스트랙 2~3방울 (대체: 바닐라 아이스크림 1큰술 녹인 것 또는 생략 가능)",
+        "section": "양념"
+      },
+      {
+        "name": "시판 캐러멜 시럽 또는 메이플 시럽",
+        "quantity_text": "약간 (대체: 설탕 1큰술 + 물 1큰술 끓인 것)",
+        "original_text": "시판 캐러멜 시럽 또는 메이플 시럽 약간 (대체: 설탕 1큰술 + 물 1큰술 끓인 것)",
+        "section": "양념"
+      }
+    ],
+    "steps": [
+      "볼에 계란 1개와 설탕을 넣고 거품이 많이 나지 않게 살살 저어 섞습니다.",
+      "우유 150ml와 바닐라 익스트랙을 넣고 잘 섞은 뒤 체에 한 번 걸러 알끈을 제거합니다. (체에 거르면 식감이 훨씬 부드러워집니다.)",
+      "전자레인지 사용이 가능한 컵이나 내열 용기에 푸딩 액을 붓고 표면에 생긴 기포를 숟가락으로 걷어냅니다.",
+      "용기 위에 랩을 씌우고 포크로 구멍을 2~3개 뚫은 뒤 전자레인지(700W 기준)에서 1분 30초~2분간 익혀줍니다.",
+      "꺼내어 한 김 식힌 뒤 냉장고에서 30분 이상 차갑게 굳히고 시럽을 뿌려 마무리합니다."
+    ]
+  },
+  {
+    "id": "dessert-07",
+    "name": "오레오 크림치즈 아이스박스 (노오븐 케이크)",
+    "category": "디저트",
+    "description": "사용자가 제공한 레시피",
+    "difficulty": "미기재",
+    "time_minutes": null,
+    "servings": null,
+    "image": "assets/recipes/dessert-07.png",
+    "image_note": "AI 생성 참고 이미지 · 실제 완성 모습과 다를 수 있습니다.",
+    "tip": "원문 분량입니다. 인분과 총 조리 시간은 제공되지 않았습니다.",
+    "source": "user",
+    "ingredients": [
+      {
+        "name": "오레오 쿠키",
+        "quantity_text": "1상자(10개입)",
+        "original_text": "오레오 쿠키 1상자(10개입)",
+        "section": "재료"
+      },
+      {
+        "name": "생크림",
+        "quantity_text": "100ml (대체: 시판 휘핑크림 또는 그릭요거트 100g)",
+        "original_text": "생크림 100ml (대체: 시판 휘핑크림 또는 그릭요거트 100g)",
+        "section": "재료"
+      },
+      {
+        "name": "크림치즈",
+        "quantity_text": "50g (생략 가능, 생략 시 생크림 150ml 사용)",
+        "original_text": "크림치즈 50g (생략 가능, 생략 시 생크림 150ml 사용)",
+        "section": "양념"
+      },
+      {
+        "name": "설탕",
+        "quantity_text": "1큰술 (그릭요거트 사용 시 1.5큰술)",
+        "original_text": "설탕 1큰술 (그릭요거트 사용 시 1.5큰술)",
+        "section": "양념"
+      }
+    ],
+    "steps": [
+      "볼에 실온에 두어 말랑해진 크림치즈와 설탕을 넣고 부드럽게 풀어줍니다.",
+      "생크림(또는 그릭요거트)을 넣고 거품기나 포크로 단단한 크림 농도가 될 때까지 섞어줍니다.",
+      "오레오 쿠키는 반으로 갈라 준비합니다. (일부는 겉면에 뿌릴 용도로 봉지에 넣어 잘게 부수어 둡니다.)",
+      "작은 밀폐용기나 컵 바닥에 크림을 얇게 펴 바른 뒤 오레오 쿠키를 깔고, 다시 크림과 쿠키를 번갈아 층층이 쌓아줍니다.",
+      "맨 윗면에 크림을 바르고 부수어 둔 오레오 가루를 뿌린 뒤 냉장고에서 2시간 이상 차갑게 숙성시켜 마무리합니다."
     ]
   }
 ]

@@ -2,6 +2,7 @@
 import json
 import os
 import re
+from fractions import Fraction
 from tempfile import NamedTemporaryFile
 import unicodedata
 
@@ -20,6 +21,38 @@ def _normalize(text):
 
 def _matches_ingredient(term, name):
     return term in name or _ingredient_aliases.get(term, term) == _ingredient_aliases.get(name, name)
+
+
+_quantity_number = r'(?:\d+\+)?\d+/[1-9]\d*|\d+(?:\.\d+)?'
+_quantity_pattern = re.compile(
+    rf'(?<![\d./])(?P<first>{_quantity_number})(?:(?P<separator>\s*[~～–-]\s*)(?P<last>{_quantity_number}))?'
+    r'(?=\s*(?:작은술|큰술|종이컵|숟가락|스푼|스쿱|인분|공기|그릇|꼬집|봉지|방울|상자|뿌리|조각|줄기|포기|'
+    r'개(?!입)|컵|단|대|장|줌|캔|모|줄|알|쪽|kg|mg|ml|g|l|ts|tsp|tbsp|t)(?![A-Za-z]))', re.IGNORECASE
+)
+
+
+def ingredient_quantity(item, portions, base_servings):
+    factor = Fraction(portions, base_servings)
+    quantity = item.get('quantity_text')
+    if quantity is None:
+        return f"{item['amount'] * float(factor):.3g} {item['unit']}"
+    if factor == 1:
+        return quantity
+
+    def scale(number):
+        scaled = sum(Fraction(part) for part in number.split('+')) * factor
+        if scaled.denominator == 1 or '/' in number:
+            return str(scaled)
+        return f'{float(scaled):.4g}'
+
+    def replace(match):
+        first = scale(match['first'])
+        if match['last'] is None:
+            return first
+        return first + match['separator'] + scale(match['last'])
+
+    quantity = re.sub(r'(?<!\w)한\s+(?=줌)', '1', quantity)
+    return _quantity_pattern.sub(replace, quantity)
 
 
 def filter_recipes(recipes, name='', ingredients='', category='전체', max_minutes=None, difficulty='전체'):

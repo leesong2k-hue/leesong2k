@@ -1,4 +1,6 @@
 """대체표와 세션에서만 유지하는 대체 레시피 UI."""
+from html import escape
+
 import streamlit as st
 from substitutions import find_substitutions, option_combinations, normalize
 
@@ -38,7 +40,16 @@ def render_table(entries):
         rows.append({'분류': ' · '.join(labels), '원래 소스': e['original'], '대체 재료': e['substitutes_text'], '사용 용도': ', '.join(e['usage'])})
     st.caption(f"전체 {len(entries)}개 대체 조합 중 {len(rows)}개 표시 · 여러 분류의 공통 조합은 각 분류에서 조회됩니다.")
     if rows:
-        st.dataframe(rows, hide_index=True, width='stretch', height=420)
+        headings = ''.join(f'<th scope="col">{label}</th>' for label in rows[0])
+        body = ''.join(
+            '<tr>' + ''.join(f'<td data-label="{label}">{escape(value)}</td>' for label, value in row.items()) + '</tr>'
+            for row in rows
+        )
+        st.markdown(
+            f'<div class="substitution-table"><table aria-label="소스 대체표">'
+            f'<thead><tr>{headings}</tr></thead><tbody>{body}</tbody></table></div>',
+            unsafe_allow_html=True,
+        )
     else:
         st.info('검색 조건에 맞는 대체 정보가 없습니다.')
     st.button('← 요리책으로 돌아가기', key='close_substitution_table', on_click=close_table)

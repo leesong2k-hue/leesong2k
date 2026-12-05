@@ -4,7 +4,7 @@ from html import escape
 import base64
 from uuid import uuid4
 import streamlit as st
-from cookbook import append_recipe, load_recipes, filter_recipes
+from cookbook import append_recipe, load_recipes, filter_recipes, ingredient_quantity
 from chat_ui import render_chat
 from substitutions import load_substitutions, find_substitutions
 from substitution_ui import show_table, render_table, render_ingredient_button, render_ingredient_choices, render_adapted_recipe
@@ -160,19 +160,19 @@ with cookbook_column:
         ingredients_column, steps_column = st.columns([1, 1.5], gap='medium')
         with ingredients_column:
             st.subheader('준비할 재료')
-            portions = selected['servings']
-            if portions:
-                portions = st.number_input('만들 인분', min_value=1, max_value=20, value=selected['servings'], step=1, key='servings_' + selected['id'])
-            else:
-                st.caption('원문 분량 · 인분 미기재')
+            base_servings = selected['servings']
+            if base_servings is None:
+                st.caption('원문에 인분 정보가 없어 기본값은 1인분입니다. 원문 분량에 맞게 기준 인분을 조절하세요.')
+                base_servings = st.number_input('기준 인분', min_value=1, value=1, step=1,
+                                                key='base_servings_' + selected['id'])
+            portions = st.number_input('만들 인분', min_value=1, value=base_servings, step=1,
+                                       key='servings_' + selected['id'])
             section = None
             for index, item in enumerate(selected['ingredients']):
                 if item.get('section') and item['section'] != section:
                     section = item['section']
                     st.markdown('**' + section + '**')
-                quantity = item.get('quantity_text')
-                if quantity is None:
-                    quantity = f"{item['amount'] * portions / selected['servings']:.3g} {item['unit']}"
+                quantity = ingredient_quantity(item, portions, base_servings)
                 if find_substitutions(item['name'], substitutions):
                     ingredient_label, ingredient_action = st.columns([1.2, 1])
                     with ingredient_label:
